@@ -1,0 +1,2 @@
+# Product slugs the daily picker must skip (one per line). Recently posted elsewhere.
+samsung-galaxy-z-flip8
