@@ -1,0 +1,73 @@
+name: NOORIX images
+
+# sync  : downloads every product image from noorixae.com into assets/noorix-products/
+#         and rebuilds catalog.json / catalog.csv (push of sync/request.txt, or manual).
+# daily : at ~07:30 Asia/Dubai picks up to 3 unused products, re-checks the LIVE price,
+#         stock and specs, renders cards with the real product photo, and writes
+#         images/noorix/daily/<date>.json for the Claude LinkedIn task (09:00 Dubai).
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 07:17 Asia/Dubai
+  push:
+    branches: [main]
+    paths:
+      - "sync/request.txt"
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "sync | daily | both"
+        default: "both"
+      date:
+        description: "daily date YYYY-MM-DD (blank = today in Dubai)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noorix-images
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install --quiet pillow requests
+          sudo apt-get update -qq > /dev/null && sudo apt-get install -y -qq fonts-inter > /dev/null || echo "fonts-inter unavailable, DejaVu fallback"
+      - name: Decide
+        id: what
+        run: |
+          T="${{ github.event.inputs.task }}"
+          case "${{ github.event_name }}" in
+            schedule) SYNC=false; DAILY=true ;;
+            push) SYNC=true; DAILY=true ;;
+            *) SYNC=false; DAILY=false
+               [ "$T" = "sync" ] || [ "$T" = "both" ] && SYNC=true
+               [ "$T" = "daily" ] || [ "$T" = "both" ] && DAILY=true ;;
+          esac
+          [ -f assets/noorix-products/catalog.json ] || SYNC=true
+          echo "sync=$SYNC" >> "$GITHUB_OUTPUT"; echo "daily=$DAILY" >> "$GITHUB_OUTPUT"
+          echo "sync=$SYNC daily=$DAILY"
+      - name: Sync product images
+        if: steps.what.outputs.sync == 'true'
+        run: python tools/sync_products.py
+      - name: Daily candidates
+        if: steps.what.outputs.daily == 'true'
+        env:
+          NOORIX_DATE: ${{ github.event.inputs.date }}
+        run: python tools/daily_pick.py || echo "daily pick reported no ready candidate"
+      - name: Commit
+        run: |
+          git config user.name "noorix-images-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets/noorix-products images/noorix
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "NOORIX images: sync=${{ steps.what.outputs.sync }} daily=${{ steps.what.outputs.daily }} [run ${{ github.run_id }}]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
