@@ -192,8 +192,8 @@ def main():
             if abs(min(p for _, p in prices) - float(offers.get("price", prices[0][1]))) > 0.5:
                 raise ValueError("pdp-data price differs from JSON-LD price")
             lines = card_specs(specs)
-            if len(lines) < 3:
-                raise ValueError("fewer than 3 specs on page")
+            if len(lines) < 4:
+                raise ValueError("fewer than 4 specs on page")
             # make sure the stored photo is still the site's current product image
             img_path = c["image"]
             if og and og != c.get("image_source_url"):
@@ -214,7 +214,7 @@ def main():
             if extras: foot.append(" · ".join(extras) + ".")
             title = pdp.get("title") or c["name"]
             desc = (prod.get("description") or "").split(".")[0]
-            subtitle = desc if 0 < len(desc) <= 70 else ""
+            subtitle = desc if 0 < len(desc) <= 95 else ""
             out = f"images/noorix/{day}-{c['slug']}.png"
             n = 2
             while os.path.exists(out):
