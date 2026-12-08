@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T16:31:13+04:00",
+ "rotation_slot": 2,
+ "candidates": [
+  {
+   "slug": "apple-watch-se-3",
+   "name": "Apple Watch SE 3 (GPS)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-se-3/",
+   "kicker": "Smartwatch pick",
+   "status": "ready",
+   "title": "Apple Watch SE 3 (GPS)",
+   "image": "images/noorix/2026-12-08-apple-watch-se-3.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-08-apple-watch-se-3.png",
+   "image_sha256": "688954f45b24f4f5d71187af7e7728b068db761e18b10a8d8b8f038dfdee9113",
+   "image_bytes": 271564,
+   "product_photo": "assets/noorix-products/apple-watch-se-3.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-watch-se-3.webp",
+   "prices": [
+    {
+     "variant": "40mm / GPS",
+     "aed": 999
+    }
+   ],
+   "all_variants": [
+    {
+     "size": "40mm",
+     "connectivity": "GPS",
+     "price": 999
+    }
+   ],
+   "colours": [
+    "Midnight",
+    "Starlight"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "Apple Watch SE 3"
+    },
+    {
+     "label": "Case size",
+     "value": "40mm"
+    },
+    {
+     "label": "Case",
+     "value": "Aluminium"
+    },
+    {
+     "label": "Connectivity",
+     "value": "GPS"
+    },
+    {
+     "label": "Colours",
+     "value": "Midnight, Starlight"
+    },
+    {
+     "label": "Configurations",
+     "value": "40mm / GPS"
+    }
+   ],
+   "card_specs": [
+    "Case size: 40mm",
+    "Case: Aluminium",
+    "Connectivity: GPS"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "checked_at": "2026-12-08T16:31:08+04:00"
+  },
+  {
+   "slug": "apple-watch-ultra-4",
+   "name": "Apple Watch Ultra 4 (GPS + Cellular)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-ultra-4/",
+   "kicker": "Smartwatch pick",
+   "status": "ready",
+   "title": "Apple Watch Ultra 4 (GPS + Cellular)",
+   "image": "images/noorix/2026-12-08-apple-watch-ultra-4.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-08-apple-watch-ultra-4.png",
+   "image_sha256": "b902f6b2d79b67559f92681d92c13df8a882a68d712c71f904dc43bbfa0cc03c",
+   "image_bytes": 386215,
+   "product_photo": "assets/noorix-products/apple-watch-ultra-4.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-watch-ultra-4.webp",
+   "prices": [
+    {
+     "variant": "49mm / GPS + Cellular",
+     "aed": 3199
+    }
+   ],
+   "all_variants": [
+    {
+     "size": "49mm",
+     "connectivity": "GPS + Cellular",
+     "edition": "Natural Titanium · Sport band",
+     "price": 3199
+    },
+    {
+     "size": "49mm",
+     "connectivity": "GPS + Cellular",
+     "edition": "Black Titanium · Milanese Loop",
+     "price": 3599
+    }
+   ],
+   "colours": [
+    "Natural Titanium",
+    "Black Titanium"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "Apple Watch Ultra 4"
+    },
+    {
+     "label": "Case size",
+     "value": "49mm"
+    },
+    {
+     "label": "Case",
+     "value": "Titanium"
+    },
+    {
+     "label": "Connectivity",
+     "value": "GPS + Cellular"
+    },
+    {
+     "label": "Colours",
+     "value": "Natural Titanium, Black Titanium"
+    },
+    {
+     "label": "Configurations",
+     "value": "49mm / GPS + Cellular / Natural Titanium · Sport band · 49mm / GPS + Cellular / Black Titanium · Milanese Loop"
+    }
+   ],
+   "card_specs": [
+    "Case size: 49mm",
+    "Case: Titanium",
+    "Connectivity: GPS + Cellular"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "checked_at": "2026-12-08T16:31:11+04:00"
+  },
+  {
+   "slug": "samsung-galaxy-watch9",
+   "name": "Samsung Galaxy Watch9",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch9/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 3 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch8",
+   "name": "Samsung Galaxy Watch8 (Bluetooth, 44mm)",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch8/",
+   "kicker": "Smartwatch pick",
+   "status": "ready",
+   "title": "Samsung Galaxy Watch8 (Bluetooth, 44mm)",
+   "image": "images/noorix/2026-12-08-samsung-galaxy-watch8.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-08-samsung-galaxy-watch8.png",
+   "image_sha256": "8b3d88a60c6de9becf0163fb3d1732e82088d4557f9988e132d51410f3bfd07f",
+   "image_bytes": 305917,
+   "product_photo": "assets/noorix-products/samsung-galaxy-watch8.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-watch8.webp",
+   "prices": [
+    {
+     "variant": "44mm / Bluetooth",
+     "aed": 659
+    }
+   ],
+   "all_variants": [
+    {
+     "size": "44mm",
+     "connectivity": "Bluetooth",
+     "price": 659
+    }
+   ],
+   "colours": [
+    "Grey"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy Watch8"
+    },
+    {
+     "label": "Case size",
+     "value": "44mm"
+    },
+    {
+     "label": "Display",
+     "value": "Dynamic AMOLED 2X"
+    },
+    {
+     "label": "OS",
+     "value": "Wear OS 6 / One UI 8 Watch"
+    },
+    {
+     "label": "Battery",
+     "value": "Up to ~40 hours"
+    },
+    {
+     "label": "Colours",
+     "value": "Grey"
+    },
+    {
+     "label": "Configurations",
+     "value": "44mm / Bluetooth"
+    }
+   ],
+   "card_specs": [
+    "Case size: 44mm",
+    "Display: Dynamic AMOLED 2X",
+    "Wear OS 6 / One UI 8 Watch",
+    "Battery: Up to ~40 hours"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "checked_at": "2026-12-08T16:31:13+04:00"
+  }
+ ],
+ "ready": [
+  "apple-watch-se-3",
+  "apple-watch-ultra-4",
+  "samsung-galaxy-watch8"
+ ]
+}
