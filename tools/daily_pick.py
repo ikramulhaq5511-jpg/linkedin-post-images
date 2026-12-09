@@ -119,6 +119,19 @@ def pick_prices(variants):
     return rows
 
 
+def make_subtitle(desc):
+    """First real sentence of the description (decimals like 6.7-inch never end a sentence)."""
+    desc = re.sub(r"\s+", " ", desc or "").strip()
+    if not desc:
+        return ""
+    first = re.split(r"(?<=[.!?])\s+(?=[A-Z])", desc)[0].strip()
+    if first.endswith("."):
+        first = first[:-1].rstrip()
+    if not (15 <= len(first) <= 95) or not render_card.text_ok(first):
+        return ""
+    return first
+
+
 SKIP_SPECS = {"brand", "model", "colours", "colors", "colour", "configurations", "variants", "warranty", "in the box"}
 
 
@@ -128,6 +141,8 @@ def card_specs(specs):
         if k.lower() in SKIP_SPECS or not v:
             continue
         line = f"{k}: {v}" if len(v) < 24 else v
+        if not render_card.text_ok(line):
+            continue
         out.append(line)
         if len(out) == 5:
             break
@@ -140,7 +155,14 @@ def main():
     os.makedirs(DAILY, exist_ok=True)
     manifest_path = os.path.join(DAILY, f"{day}.json")
     if os.path.exists(manifest_path):
-        print(f"{manifest_path} exists; nothing to do"); return 0
+        if os.environ.get("NOORIX_FORCE") == "1":
+            n = 1
+            while os.path.exists(os.path.join(DAILY, f"{day}-attempt{n}.json")):
+                n += 1
+            os.rename(manifest_path, os.path.join(DAILY, f"{day}-attempt{n}.json"))
+            print(f"force: previous manifest kept as {day}-attempt{n}.json")
+        else:
+            print(f"{manifest_path} exists; nothing to do"); return 0
     cat = json.load(open(CAT))["products"]
     # history: slugs + brands used in the last 14 days (from earlier manifests)
     recent, used_dates = set(), []
@@ -176,7 +198,7 @@ def main():
 
     candidates, tried = [], 0
     for kicker, c in pool:
-        if len([x for x in candidates if x["status"] == "ready"]) >= N_CANDIDATES or tried >= 15:
+        if len([x for x in candidates if x["status"] == "ready"]) >= N_CANDIDATES or tried >= 30:
             break
         tried += 1
         rec = {"slug": c["slug"], "name": c["name"], "brand": c["brand"], "category": c["category"], "url": c["url"], "kicker": kicker}
@@ -213,8 +235,7 @@ def main():
             if pay["tabby"]: extras.append("Tabby on eligible orders, subject to approval")
             if extras: foot.append(" · ".join(extras) + ".")
             title = pdp.get("title") or c["name"]
-            desc = (prod.get("description") or "").split(".")[0]
-            subtitle = desc if 0 < len(desc) <= 95 else ""
+            subtitle = make_subtitle(prod.get("description"))
             out = f"images/noorix/{day}-{c['slug']}.png"
             n = 2
             while os.path.exists(out):
@@ -231,6 +252,7 @@ def main():
                         "all_variants": pdp.get("variants"), "colours": pdp.get("colours"),
                         "specs": [{"label": k, "value": v} for k, v in specs], "card_specs": lines,
                         "subtitle": subtitle, "payment": pay, "availability": avail,
+                        "validation": "passed: text complete, no overflow/overlap, photo size ok",
                         "checked_at": datetime.now(DUBAI).isoformat(timespec="seconds")})
             print(f"ready: {c['slug']} -> {out}")
         except Exception as e:
