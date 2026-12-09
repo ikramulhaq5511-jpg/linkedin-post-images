@@ -2,24 +2,32 @@ name: NOORIX images
 
 # sync  : downloads every product image from noorixae.com into assets/noorix-products/
 #         and rebuilds catalog.json / catalog.csv (push of sync/request.txt, or manual).
-# daily : at ~07:30 Asia/Dubai picks up to 3 unused products, re-checks the LIVE price,
-#         stock and specs, renders cards with the real product photo, and writes
-#         images/noorix/daily/<date>.json for the Claude LinkedIn task (09:00 Dubai).
+# daily : at 06:00 Asia/Dubai (backup run 07:30) picks up to 3 unused products, re-checks the
+#         LIVE price, stock and specs, renders cards with the real product photo, validates
+#         every card (complete text, no overflow/overlap) and writes
+#         images/noorix/daily/<date>.json for the Claude LinkedIn task (09:00 Dubai, posts 10:00).
+#         Edit sync/daily-request.txt to force-regenerate today's cards.
+# If no card passes validation the run FAILS, so GitHub emails the repo owner.
 on:
   schedule:
-    - cron: "17 3 * * *"   # 07:17 Asia/Dubai
+    - cron: "0 2 * * *"    # 06:00 Asia/Dubai
+    - cron: "30 3 * * *"   # 07:30 Asia/Dubai backup (does nothing if today's cards exist)
   push:
     branches: [main]
     paths:
       - "sync/request.txt"
+      - "sync/daily-request.txt"
   workflow_dispatch:
     inputs:
       task:
         description: "sync | daily | both"
-        default: "both"
+        default: "daily"
       date:
         description: "daily date YYYY-MM-DD (blank = today in Dubai)"
         default: ""
+      force:
+        description: "regenerate the daily cards even if they exist (1 = yes)"
+        default: "0"
 
 permissions:
   contents: write
@@ -34,6 +42,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -44,17 +54,21 @@ jobs:
       - name: Decide
         id: what
         run: |
-          T="${{ github.event.inputs.task }}"
+          T="${{ github.event.inputs.task }}"; FORCE="${{ github.event.inputs.force }}"
           case "${{ github.event_name }}" in
-            schedule) SYNC=false; DAILY=true ;;
-            push) SYNC=true; DAILY=true ;;
+            schedule) SYNC=false; DAILY=true; FORCE=0 ;;
+            push)
+              CHANGED=$(git diff --name-only HEAD~1 HEAD || true)
+              SYNC=false; DAILY=false; FORCE=0
+              echo "$CHANGED" | grep -qx "sync/request.txt" && { SYNC=true; DAILY=true; }
+              echo "$CHANGED" | grep -qx "sync/daily-request.txt" && { DAILY=true; FORCE=1; } ;;
             *) SYNC=false; DAILY=false
                [ "$T" = "sync" ] || [ "$T" = "both" ] && SYNC=true
                [ "$T" = "daily" ] || [ "$T" = "both" ] && DAILY=true ;;
           esac
           [ -f assets/noorix-products/catalog.json ] || SYNC=true
-          echo "sync=$SYNC" >> "$GITHUB_OUTPUT"; echo "daily=$DAILY" >> "$GITHUB_OUTPUT"
-          echo "sync=$SYNC daily=$DAILY"
+          echo "sync=$SYNC" >> "$GITHUB_OUTPUT"; echo "daily=$DAILY" >> "$GITHUB_OUTPUT"; echo "force=${FORCE:-0}" >> "$GITHUB_OUTPUT"
+          echo "sync=$SYNC daily=$DAILY force=${FORCE:-0}"
       - name: Sync product images
         if: steps.what.outputs.sync == 'true'
         run: python tools/sync_products.py
@@ -62,8 +76,10 @@ jobs:
         if: steps.what.outputs.daily == 'true'
         env:
           NOORIX_DATE: ${{ github.event.inputs.date }}
-        run: python tools/daily_pick.py || echo "daily pick reported no ready candidate"
+          NOORIX_FORCE: ${{ steps.what.outputs.force }}
+        run: python -u tools/daily_pick.py
       - name: Commit
+        if: always()
         run: |
           git config user.name "noorix-images-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
