@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T08:42:44+04:00",
+ "generated_at": "2026-12-09T10:14:25+04:00",
  "rotation_slot": 3,
  "candidates": [
   {
@@ -12,10 +12,10 @@
    "kicker": "OnePlus at NOORIX",
    "status": "ready",
    "title": "OnePlus 10T 5G",
-   "image": "images/noorix/2026-12-09-oneplus-10t.png",
-   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-10t.png",
-   "image_sha256": "cf64f43dd324c4ccb16e19c0d98c59662d332fdf28b8a00a5d47d26f5331e9ec",
-   "image_bytes": 468471,
+   "image": "images/noorix/2026-12-09-oneplus-10t-2.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-10t-2.png",
+   "image_sha256": "9468b7530e89e64a784ef3da357f76f7c0d495e984000d8a76e8f4d9f6060d10",
+   "image_bytes": 453625,
    "product_photo": "assets/noorix-products/oneplus-10t.png",
    "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-10t.png",
    "prices": [
@@ -100,7 +100,7 @@
     "Front camera: 16MP",
     "4,800mAh · 150W SUPERVOOC (125W on 110V)"
    ],
-   "subtitle": "OnePlus 10T 5G with Snapdragon 8+ Gen 1, a 6",
+   "subtitle": "",
    "payment": {
     "cod": true,
     "card": true,
@@ -111,7 +111,8 @@
     "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
    },
    "availability": "InStock",
-   "checked_at": "2026-12-09T08:42:40+04:00"
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-09T10:14:21+04:00"
   },
   {
    "slug": "oneplus-10r",
@@ -132,10 +133,10 @@
    "kicker": "OnePlus at NOORIX",
    "status": "ready",
    "title": "OnePlus Nord 6 5G",
-   "image": "images/noorix/2026-12-09-oneplus-nord-6.png",
-   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-nord-6.png",
-   "image_sha256": "0c04326858bcdacdf4d7201f5fe1a5ce475a63f2021a9138cff331c9cf70091a",
-   "image_bytes": 375886,
+   "image": "images/noorix/2026-12-09-oneplus-nord-6-2.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-nord-6-2.png",
+   "image_sha256": "5af418d27ddcb573948f51954418db9e4af3a59137f912f89be419b61f5113d8",
+   "image_bytes": 358737,
    "product_photo": "assets/noorix-products/oneplus-nord-6.png",
    "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-nord-6.png",
    "prices": [
@@ -210,7 +211,7 @@
     "Front camera: 32MP",
     "Battery: 9,000mAh"
    ],
-   "subtitle": "OnePlus Nord 6 combines Snapdragon 8s Gen 4, a 6",
+   "subtitle": "",
    "payment": {
     "cod": true,
     "card": true,
@@ -221,7 +222,8 @@
     "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
    },
    "availability": "InStock",
-   "checked_at": "2026-12-09T08:42:42+04:00"
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-09T10:14:23+04:00"
   },
   {
    "slug": "oneplus-11r",
@@ -232,10 +234,10 @@
    "kicker": "OnePlus at NOORIX",
    "status": "ready",
    "title": "OnePlus 11R 5G",
-   "image": "images/noorix/2026-12-09-oneplus-11r.png",
-   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-11r.png",
-   "image_sha256": "3f16118212ec59cbe31fa82c5587fe4271eaf5cf50a226d8f9280d5facaddb71",
-   "image_bytes": 441617,
+   "image": "images/noorix/2026-12-09-oneplus-11r-2.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-11r-2.png",
+   "image_sha256": "98fd629c0259a37ec6a9f2bf79bbb21b04b9d7c20087d1c7f614ebdb94368e56",
+   "image_bytes": 426097,
    "product_photo": "assets/noorix-products/oneplus-11r.png",
    "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-11r.png",
    "prices": [
@@ -333,7 +335,7 @@
     "Front camera: 16MP",
     "5,000mAh · 100W SUPERVOOC"
    ],
-   "subtitle": "OnePlus 11R 5G with Snapdragon 8+ Gen 1, a 6",
+   "subtitle": "",
    "payment": {
     "cod": true,
     "card": true,
@@ -344,7 +346,8 @@
     "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
    },
    "availability": "InStock",
-   "checked_at": "2026-12-09T08:42:44+04:00"
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-09T10:14:25+04:00"
   }
  ],
  "ready": [
