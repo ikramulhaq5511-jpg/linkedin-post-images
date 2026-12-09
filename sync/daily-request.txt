@@ -1,0 +1,2 @@
+Force-regenerate the daily NOORIX LinkedIn cards. Edit this file (any change) to trigger.
+2026-12-09: regenerate after the subtitle fix.
