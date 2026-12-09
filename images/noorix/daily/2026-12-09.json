@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T08:42:44+04:00",
+ "rotation_slot": 3,
+ "candidates": [
+  {
+   "slug": "oneplus-10t",
+   "name": "OnePlus 10T 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10t/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 10T 5G",
+   "image": "images/noorix/2026-12-09-oneplus-10t.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-10t.png",
+   "image_sha256": "cf64f43dd324c4ccb16e19c0d98c59662d332fdf28b8a00a5d47d26f5331e9ec",
+   "image_bytes": 468471,
+   "product_photo": "assets/noorix-products/oneplus-10t.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-10t.png",
+   "prices": [
+    {
+     "variant": "16GB / 256GB",
+     "aed": 1050
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 1050
+    }
+   ],
+   "colours": [
+    "Moonstone Black",
+    "Jade Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 10T"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch FHD+ AMOLED, up to 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8+ Gen 1"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main (Sony IMX766, OIS) · 8MP ultra-wide · 2MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,800mAh · 150W SUPERVOOC (125W on 110V)"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 256GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 12.1 (Android 12)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Moonstone Black, Jade Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch FHD+ AMOLED, up to 120Hz",
+    "Qualcomm Snapdragon 8+ Gen 1",
+    "50MP main (Sony IMX766, OIS) · 8MP ultra-wide · 2MP macro",
+    "Front camera: 16MP",
+    "4,800mAh · 150W SUPERVOOC (125W on 110V)"
+   ],
+   "subtitle": "OnePlus 10T 5G with Snapdragon 8+ Gen 1, a 6",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "checked_at": "2026-12-09T08:42:40+04:00"
+  },
+  {
+   "slug": "oneplus-10r",
+   "name": "OnePlus 10R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "skipped",
+   "reason": "specs do not fit"
+  },
+  {
+   "slug": "oneplus-nord-6",
+   "name": "OnePlus Nord 6 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-nord-6/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus Nord 6 5G",
+   "image": "images/noorix/2026-12-09-oneplus-nord-6.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-nord-6.png",
+   "image_sha256": "0c04326858bcdacdf4d7201f5fe1a5ce475a63f2021a9138cff331c9cf70091a",
+   "image_bytes": 375886,
+   "product_photo": "assets/noorix-products/oneplus-nord-6.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-nord-6.png",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1699
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 1999
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1699
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 1999
+    }
+   ],
+   "colours": [
+    "Pitch Black",
+    "Fresh Mint",
+    "Quick Silver"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus Nord 6"
+    },
+    {
+     "label": "Display",
+     "value": "6.78-inch 1.5K AMOLED, up to 165Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8s Gen 4"
+    },
+    {
+     "label": "Rear camera",
+     "value": "50MP Sony LYTIA with dual-axis OIS"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "9,000mAh"
+    },
+    {
+     "label": "Colours",
+     "value": "Pitch Black, Fresh Mint, Quick Silver"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.78-inch 1.5K AMOLED, up to 165Hz",
+    "Processor: Snapdragon 8s Gen 4",
+    "50MP Sony LYTIA with dual-axis OIS",
+    "Front camera: 32MP",
+    "Battery: 9,000mAh"
+   ],
+   "subtitle": "OnePlus Nord 6 combines Snapdragon 8s Gen 4, a 6",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "checked_at": "2026-12-09T08:42:42+04:00"
+  },
+  {
+   "slug": "oneplus-11r",
+   "name": "OnePlus 11R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-11r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 11R 5G",
+   "image": "images/noorix/2026-12-09-oneplus-11r.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-09-oneplus-11r.png",
+   "image_sha256": "3f16118212ec59cbe31fa82c5587fe4271eaf5cf50a226d8f9280d5facaddb71",
+   "image_bytes": 441617,
+   "product_photo": "assets/noorix-products/oneplus-11r.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-11r.png",
+   "prices": [
+    {
+     "variant": "16GB / 256GB",
+     "aed": 1050
+    },
+    {
+     "variant": "16GB / 512GB",
+     "aed": 1150
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 1050
+    },
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 1150
+    }
+   ],
+   "colours": [
+    "Sonic Black",
+    "Galactic Silver"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 11R"
+    },
+    {
+     "label": "Display",
+     "value": "6.74-inch 1.5K (2772 × 1240) AMOLED, up to 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8+ Gen 1"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main (Sony IMX890, OIS) · 8MP ultra-wide · 2MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 100W SUPERVOOC"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 256GB or 512GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Version",
+     "value": "Supplied as Dual SIM Global Version (supplier description); 11R officially released in India; 16GB/512GB matches the China OnePlus Ace 2"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 13 (Android 13)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Sonic Black, Galactic Silver"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 256GB · 16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.74-inch 1.5K (2772 × 1240) AMOLED, up to 120Hz",
+    "Qualcomm Snapdragon 8+ Gen 1",
+    "50MP main (Sony IMX890, OIS) · 8MP ultra-wide · 2MP macro",
+    "Front camera: 16MP",
+    "5,000mAh · 100W SUPERVOOC"
+   ],
+   "subtitle": "OnePlus 11R 5G with Snapdragon 8+ Gen 1, a 6",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "checked_at": "2026-12-09T08:42:44+04:00"
+  }
+ ],
+ "ready": [
+  "oneplus-10t",
+  "oneplus-nord-6",
+  "oneplus-11r"
+ ]
+}
