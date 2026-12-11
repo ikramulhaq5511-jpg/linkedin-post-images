@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T07:31:57+04:00",
+ "rotation_slot": 5,
+ "candidates": [
+  {
+   "slug": "redmi-15r",
+   "name": "Xiaomi Redmi 15R 5G",
+   "brand": "Redmi",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/redmi-15r/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "Xiaomi Redmi 15R 5G",
+   "image": "images/noorix/2026-12-11-redmi-15r.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-11-redmi-15r.png",
+   "image_sha256": "517ee723ded5b2d4fe5cb0db248586ce217006f29b2eb3d291259ddb5265824e",
+   "image_bytes": 512133,
+   "product_photo": "assets/noorix-products/redmi-15r.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/redmi-15r.png",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 410
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 410
+    }
+   ],
+   "colours": [
+    "Star Rock Black",
+    "Cloud Mist White",
+    "Lime Green",
+    "Twilight Purple"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Redmi"
+    },
+    {
+     "label": "Model",
+     "value": "Redmi 15R"
+    },
+    {
+     "label": "Display",
+     "value": "6.9-inch, up to 120Hz, 810 nits peak brightness"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Dimensity 6300 (6nm)"
+    },
+    {
+     "label": "Rear camera",
+     "value": "13MP main"
+    },
+    {
+     "label": "Battery",
+     "value": "6,000mAh"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB RAM · 256GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "Other",
+     "value": "3.5mm headphone jack"
+    },
+    {
+     "label": "Dimensions & weight",
+     "value": "7.99 mm thick · 205 g"
+    },
+    {
+     "label": "OS",
+     "value": "Xiaomi HyperOS 2"
+    },
+    {
+     "label": "Version",
+     "value": "China-market model (not sold by Xiaomi UAE) — software may not include Google Play services"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Star Rock Black, Cloud Mist White, Lime Green, Twilight Purple"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.9-inch, up to 120Hz, 810 nits peak brightness",
+    "MediaTek Dimensity 6300 (6nm)",
+    "Rear camera: 13MP main",
+    "Battery: 6,000mAh",
+    "Memory: 8GB RAM · 256GB storage"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-11T07:31:54+04:00"
+  },
+  {
+   "slug": "redmi-note-15-pro-plus",
+   "name": "Xiaomi Redmi Note 15 Pro+ 5G",
+   "brand": "Redmi",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/redmi-note-15-pro-plus/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "Xiaomi Redmi Note 15 Pro+ 5G",
+   "image": "images/noorix/2026-12-11-redmi-note-15-pro-plus.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-11-redmi-note-15-pro-plus.png",
+   "image_sha256": "b8b8434f62bcbcf0ca3b453557a91f8ba68cc50cb75d9528a856d74aa7c62d94",
+   "image_bytes": 257522,
+   "product_photo": "assets/noorix-products/redmi-note-15-pro-plus.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/redmi-note-15-pro-plus.webp",
+   "prices": [
+    {
+     "variant": "12GB / 512GB",
+     "aed": 1498
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 1498
+    }
+   ],
+   "colours": [
+    "Black",
+    "Mocha Brown"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Redmi"
+    },
+    {
+     "label": "Model",
+     "value": "Redmi Note 15 Pro+ 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.83-inch CrystalRes AMOLED, 1.5K, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 7s Gen 4"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "200MP OIS + 8MP ultra-wide"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,500mAh · 100W HyperCharge"
+    },
+    {
+     "label": "Durability",
+     "value": "IP66 / IP68 / IP69K"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Mocha Brown"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.83-inch CrystalRes AMOLED, 1.5K, 120Hz",
+    "Processor: Snapdragon 7s Gen 4",
+    "200MP OIS + 8MP ultra-wide",
+    "Front camera: 32MP",
+    "6,500mAh · 100W HyperCharge"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-11T07:31:56+04:00"
+  },
+  {
+   "slug": "redmi-note-15-pro",
+   "name": "Xiaomi Redmi Note 15 Pro 5G",
+   "brand": "Redmi",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/redmi-note-15-pro/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "Xiaomi Redmi Note 15 Pro 5G",
+   "image": "images/noorix/2026-12-11-redmi-note-15-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-11-redmi-note-15-pro.png",
+   "image_sha256": "b93b7f0194db881f1fb2ca32d34bc46b7ab02b451a85d715b621393f62e22b7f",
+   "image_bytes": 245965,
+   "product_photo": "assets/noorix-products/redmi-note-15-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/redmi-note-15-pro.webp",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 1401
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 1401
+    }
+   ],
+   "colours": [
+    "Black",
+    "Titanium"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Redmi"
+    },
+    {
+     "label": "Model",
+     "value": "Redmi Note 15 Pro 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.83-inch AMOLED, 1.5K, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Dimensity 7400-Ultra"
+    },
+    {
+     "label": "Main camera",
+     "value": "200MP OIS (1/1.4\")"
+    },
+    {
+     "label": "Battery",
+     "value": "6,580mAh · 45W"
+    },
+    {
+     "label": "Durability",
+     "value": "IP66 / IP68 / IP69 / IP69K"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Titanium"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.83-inch AMOLED, 1.5K, 120Hz",
+    "MediaTek Dimensity 7400-Ultra",
+    "Main camera: 200MP OIS (1/1.4\")",
+    "Battery: 6,580mAh · 45W",
+    "IP66 / IP68 / IP69 / IP69K"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-11T07:31:57+04:00"
+  }
+ ],
+ "ready": [
+  "redmi-15r",
+  "redmi-note-15-pro-plus",
+  "redmi-note-15-pro"
+ ]
+}
