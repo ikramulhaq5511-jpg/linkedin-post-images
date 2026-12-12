@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T07:21:11+04:00",
+ "rotation_slot": 6,
+ "candidates": [
+  {
+   "slug": "google-pixel-11",
+   "name": "Google Pixel 11 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-11/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 11 5G",
+   "image": "images/noorix/2026-12-12-google-pixel-11.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-12-google-pixel-11.png",
+   "image_sha256": "9df024b3d52a1749b538818fe7956db737d2ce03b59cb4b88e1b31543b2972c1",
+   "image_bytes": 387590,
+   "product_photo": "assets/noorix-products/google-pixel-11.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-11.webp",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 2679
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 3079
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 2679
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 3079
+    }
+   ],
+   "colours": [
+    "Obsidian",
+    "Frost",
+    "Pistachio",
+    "Hibiscus"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 11"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch Actua OLED"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G6 · Titan M3 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "12GB RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP wide · 13MP ultrawide · 10.8MP telephoto"
+    },
+    {
+     "label": "Battery",
+     "value": "4,985mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM (international version; US models are eSIM-only)"
+    },
+    {
+     "label": "Colours",
+     "value": "Obsidian, Frost, Pistachio, Hibiscus"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.3-inch Actua OLED",
+    "Google Tensor G6 · Titan M3 security chip",
+    "Memory: 12GB RAM",
+    "48MP wide · 13MP ultrawide · 10.8MP telephoto",
+    "4,985mAh (typical) · fast charging · wireless charging"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-12T07:21:08+04:00"
+  },
+  {
+   "slug": "oneplus-nord-ce6",
+   "name": "OnePlus Nord CE6 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-nord-ce6/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "OnePlus Nord CE6 5G",
+   "image": "images/noorix/2026-12-12-oneplus-nord-ce6.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-12-oneplus-nord-ce6.png",
+   "image_sha256": "93ca6dadb3ee56739a5bf8e8806445608372294daa3ff74a7535a815849cd7be",
+   "image_bytes": 297222,
+   "product_photo": "assets/noorix-products/oneplus-nord-ce6.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-nord-ce6.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1299
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1299
+    }
+   ],
+   "colours": [
+    "Pitch Black",
+    "Fresh Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus Nord CE6"
+    },
+    {
+     "label": "Display",
+     "value": "6.78-inch 1.5K AMOLED, 144Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 7s Gen 4"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main · 2MP"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "7,500mAh · 80W"
+    },
+    {
+     "label": "OS",
+     "value": "OxygenOS 16 (Android 16)"
+    },
+    {
+     "label": "Colours",
+     "value": "Pitch Black, Fresh Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.78-inch 1.5K AMOLED, 144Hz",
+    "Processor: Snapdragon 7s Gen 4",
+    "Rear cameras: 50MP main · 2MP",
+    "Front camera: 32MP",
+    "Battery: 7,500mAh · 80W"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-12T07:21:09+04:00"
+  },
+  {
+   "slug": "google-pixel-7-pro",
+   "name": "Google Pixel 7 Pro 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-7-pro/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 7 Pro 5G",
+   "image": "images/noorix/2026-12-12-google-pixel-7-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-12-google-pixel-7-pro.png",
+   "image_sha256": "9b38663309a70d22f7e059bcc7a600ed4c47dbd69a10b6358c2ec4467623bc70",
+   "image_bytes": 402787,
+   "product_photo": "assets/noorix-products/google-pixel-7-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-7-pro.webp",
+   "prices": [
+    {
+     "variant": "12GB / 128GB",
+     "aed": 1529
+    },
+    {
+     "variant": "12GB / 256GB",
+     "aed": 1829
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 1979
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "128GB",
+     "price": 1529
+    },
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 1829
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 1979
+    }
+   ],
+   "colours": [
+    "Obsidian",
+    "Snow",
+    "Hazel"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 7 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch QHD+ LTPO OLED, up to 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G2 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "12GB LPDDR5 RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP wide · 12MP ultrawide · 48MP 5x telephoto"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM"
+    },
+    {
+     "label": "Colours",
+     "value": "Obsidian, Snow, Hazel"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 128GB · 12GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch QHD+ LTPO OLED, up to 120Hz",
+    "Google Tensor G2 · Titan M2 security chip",
+    "Memory: 12GB LPDDR5 RAM",
+    "50MP wide · 12MP ultrawide · 48MP 5x telephoto",
+    "5,000mAh (typical) · fast charging · wireless charging"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-12T07:21:11+04:00"
+  }
+ ],
+ "ready": [
+  "google-pixel-11",
+  "oneplus-nord-ce6",
+  "google-pixel-7-pro"
+ ]
+}
