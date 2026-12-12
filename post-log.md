@@ -5,3 +5,4 @@
 | 2026-12-09 | Segregation of duties (internal controls) | 7 | images/accounting/2026-12-09-segregation-of-duties.png | 6b18c243ee4647a4ea4e04dd |
 | 2026-12-10 | IFRS 16 leases in 4 steps (worked example) | 4 | images/accounting/2026-12-10-ifrs-16-leases.png | 6b1a13dc538875542b6286bf |
 | 2026-12-11 | Cash conversion cycle (DSO + DIO − DPO, worked example) | 8 | images/accounting/2026-12-11-cash-conversion-cycle.png | 6b1b654b898034b4522f790a |
+| 2026-12-12 | 6 ways to stop duplicate supplier payments (AP controls; V1 photo-top tips layout, 6 tips; photo 6694921) | V1 Tips & Best Practices | images/accounting/2026-12-12-duplicate-payment-prevention.png | pending |
