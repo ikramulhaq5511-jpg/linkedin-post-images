@@ -1,0 +1,324 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T07:38:30+04:00",
+ "rotation_slot": 0,
+ "candidates": [
+  {
+   "slug": "samsung-galaxy-a57",
+   "name": "Samsung Galaxy A57 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-a57/",
+   "kicker": "Samsung at NOORIX",
+   "status": "ready",
+   "title": "Samsung Galaxy A57 5G",
+   "image": "images/noorix/2026-12-13-samsung-galaxy-a57.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-13-samsung-galaxy-a57.png",
+   "image_sha256": "81dede724b8615936003b0eeb719c12f81ac0c556c51cf128c6831a75a02ac6c",
+   "image_bytes": 305166,
+   "product_photo": "assets/noorix-products/samsung-galaxy-a57.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-a57.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1378
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 1999
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1378
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 1999
+    }
+   ],
+   "colours": [
+    "Awesome Navy",
+    "Awesome Gray",
+    "Awesome Icyblue",
+    "Awesome Lilac"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy A57 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch Super AMOLED+, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Exynos 1680 (4nm)"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP OIS · 12MP ultra-wide · 5MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "12MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 45W wired"
+    },
+    {
+     "label": "Weight",
+     "value": "179 g"
+    },
+    {
+     "label": "Colours",
+     "value": "Awesome Navy, Awesome Gray, Awesome Icyblue, Awesome Lilac"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch Super AMOLED+, 120Hz",
+    "Processor: Exynos 1680 (4nm)",
+    "50MP OIS · 12MP ultra-wide · 5MP macro",
+    "Front camera: 12MP",
+    "Battery: 5,000mAh · 45W wired"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-13T07:38:26+04:00"
+  },
+  {
+   "slug": "samsung-galaxy-z-flip7-fe",
+   "name": "Samsung Galaxy Z Flip7 FE 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-flip7-fe/",
+   "kicker": "Samsung at NOORIX",
+   "status": "ready",
+   "title": "Samsung Galaxy Z Flip7 FE 5G",
+   "image": "images/noorix/2026-12-13-samsung-galaxy-z-flip7-fe.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-13-samsung-galaxy-z-flip7-fe.png",
+   "image_sha256": "0e0b7aadc939e1fcd81aafb96121bf85ca8536557a7e7337d59608843ec638bd",
+   "image_bytes": 233633,
+   "product_photo": "assets/noorix-products/samsung-galaxy-z-flip7-fe.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-z-flip7-fe.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 2199
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 2199
+    }
+   ],
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy Z Flip7 FE"
+    },
+    {
+     "label": "Main display",
+     "value": "6.7-inch FHD+ Dynamic AMOLED 2X"
+    },
+    {
+     "label": "Processor",
+     "value": "Exynos 2400"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP + 12MP"
+    },
+    {
+     "label": "Front camera",
+     "value": "10MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,000mAh"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, White"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch FHD+ Dynamic AMOLED 2X",
+    "Processor: Exynos 2400",
+    "Rear cameras: 50MP + 12MP",
+    "Front camera: 10MP",
+    "Battery: 4,000mAh"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-13T07:38:28+04:00"
+  },
+  {
+   "slug": "samsung-galaxy-a37",
+   "name": "Samsung Galaxy A37 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-a37/",
+   "kicker": "Samsung at NOORIX",
+   "status": "ready",
+   "title": "Samsung Galaxy A37 5G",
+   "image": "images/noorix/2026-12-13-samsung-galaxy-a37.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-13-samsung-galaxy-a37.png",
+   "image_sha256": "0e8b70ab60d99636d1219ecd428a61c628714f61e5094e25fcb62571b40d2a94",
+   "image_bytes": 305317,
+   "product_photo": "assets/noorix-products/samsung-galaxy-a37.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-a37.webp",
+   "prices": [
+    {
+     "variant": "6GB / 128GB",
+     "aed": 1034
+    },
+    {
+     "variant": "8GB / 128GB",
+     "aed": 1099
+    },
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1229
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "6GB",
+     "storage": "128GB",
+     "price": 1034
+    },
+    {
+     "ram": "8GB",
+     "storage": "128GB",
+     "price": 1099
+    },
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1229
+    }
+   ],
+   "colours": [
+    "Awesome Charcoal",
+    "Awesome Lavender",
+    "Awesome Graygreen",
+    "Awesome White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy A37 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch Super AMOLED, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Exynos 1480"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP OIS · 8MP ultra-wide · 5MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "12MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 45W wired"
+    },
+    {
+     "label": "Weight",
+     "value": "196 g"
+    },
+    {
+     "label": "Colours",
+     "value": "Awesome Charcoal, Awesome Lavender, Awesome Graygreen, Awesome White"
+    },
+    {
+     "label": "Configurations",
+     "value": "6GB RAM / 128GB · 8GB RAM / 128GB · 8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch Super AMOLED, 120Hz",
+    "Processor: Exynos 1480",
+    "50MP OIS · 8MP ultra-wide · 5MP macro",
+    "Front camera: 12MP",
+    "Battery: 5,000mAh · 45W wired"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-13T07:38:30+04:00"
+  }
+ ],
+ "ready": [
+  "samsung-galaxy-a57",
+  "samsung-galaxy-z-flip7-fe",
+  "samsung-galaxy-a37"
+ ]
+}
