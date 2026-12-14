@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T07:31:32+04:00",
+ "rotation_slot": 1,
+ "candidates": [
+  {
+   "slug": "apple-iphone-18-pro-max",
+   "name": "Apple iPhone 18 Pro Max",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-18-pro-max/",
+   "kicker": "iPhone at NOORIX",
+   "status": "ready",
+   "title": "Apple iPhone 18 Pro Max",
+   "image": "images/noorix/2026-12-14-apple-iphone-18-pro-max.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-14-apple-iphone-18-pro-max.png",
+   "image_sha256": "6e398272995d2614c7bee5322f7b27803913fc3903475be03ad265fad9eef91f",
+   "image_bytes": 505542,
+   "product_photo": "assets/noorix-products/apple-iphone-18-pro-max.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-18-pro-max.webp",
+   "prices": [
+    {
+     "variant": "256GB",
+     "aed": 5499
+    },
+    {
+     "variant": "1TB",
+     "aed": 8049
+    },
+    {
+     "variant": "2TB",
+     "aed": 10599
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "256GB",
+     "price": 5499
+    },
+    {
+     "storage": "512GB",
+     "price": 6349
+    },
+    {
+     "storage": "1TB",
+     "price": 8049
+    },
+    {
+     "storage": "2TB",
+     "price": 10599
+    }
+   ],
+   "colours": [
+    "Burgundy",
+    "Glacier",
+    "Silver",
+    "Black"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 18 Pro Max"
+    },
+    {
+     "label": "Display",
+     "value": "6.9-inch Super Retina XDR, ProMotion 120Hz, Always-On"
+    },
+    {
+     "label": "Chip",
+     "value": "A20 Pro (2nm), 6-core CPU, 7-core GPU"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP Fusion Main (variable aperture) · 48MP Telephoto · 48MP Ultra Wide"
+    },
+    {
+     "label": "Battery",
+     "value": "Up to 45 hours video playback (eSIM models)"
+    },
+    {
+     "label": "SIM",
+     "value": "eSIM only (UAE)"
+    },
+    {
+     "label": "Storage",
+     "value": "256GB / 512GB / 1TB / 2TB"
+    },
+    {
+     "label": "Colours",
+     "value": "Burgundy, Glacier, Silver, Black"
+    },
+    {
+     "label": "Configurations",
+     "value": "256GB · 512GB · 1TB · 2TB"
+    }
+   ],
+   "card_specs": [
+    "6.9-inch Super Retina XDR, ProMotion 120Hz, Always-On",
+    "A20 Pro (2nm), 6-core CPU, 7-core GPU",
+    "48MP Fusion Main (variable aperture) · 48MP Telephoto · 48MP Ultra Wide",
+    "Up to 45 hours video playback (eSIM models)",
+    "SIM: eSIM only (UAE)"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-14T07:31:28+04:00"
+  },
+  {
+   "slug": "apple-iphone-air-case-magsafe",
+   "name": "Apple iPhone Air Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-air-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-16e",
+   "name": "Apple iPhone 16e",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-16e/",
+   "kicker": "iPhone at NOORIX",
+   "status": "ready",
+   "title": "Apple iPhone 16e",
+   "image": "images/noorix/2026-12-14-apple-iphone-16e.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-14-apple-iphone-16e.png",
+   "image_sha256": "5d7adc222d433909e969429bfc76fa70d8a24a66bcd926cd19ab22b210312979",
+   "image_bytes": 350510,
+   "product_photo": "assets/noorix-products/apple-iphone-16e.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-16e.webp",
+   "prices": [
+    {
+     "variant": "128GB",
+     "aed": 2529
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "128GB",
+     "price": 2529
+    }
+   ],
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 16e"
+    },
+    {
+     "label": "Display",
+     "value": "6.1-inch Super Retina XDR OLED"
+    },
+    {
+     "label": "Chip",
+     "value": "A18"
+    },
+    {
+     "label": "Rear camera",
+     "value": "48MP Fusion"
+    },
+    {
+     "label": "Front camera",
+     "value": "12MP TrueDepth"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, White"
+    },
+    {
+     "label": "Configurations",
+     "value": "128GB"
+    }
+   ],
+   "card_specs": [
+    "6.1-inch Super Retina XDR OLED",
+    "Chip: A18",
+    "Rear camera: 48MP Fusion",
+    "Front camera: 12MP TrueDepth"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-14T07:31:31+04:00"
+  },
+  {
+   "slug": "apple-iphone-17",
+   "name": "Apple iPhone 17",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-17/",
+   "kicker": "iPhone at NOORIX",
+   "status": "ready",
+   "title": "Apple iPhone 17",
+   "image": "images/noorix/2026-12-14-apple-iphone-17.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-14-apple-iphone-17.png",
+   "image_sha256": "3b8d0e44d35379b52b486d064515a2ca14b0f9e10ae7bcb69c453fe1e89e67ee",
+   "image_bytes": 327760,
+   "product_photo": "assets/noorix-products/apple-iphone-17.jpg",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-17.jpg",
+   "prices": [
+    {
+     "variant": "256GB",
+     "aed": 3799
+    },
+    {
+     "variant": "512GB",
+     "aed": 4649
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "256GB",
+     "price": 3799
+    },
+    {
+     "storage": "512GB",
+     "price": 4649
+    }
+   ],
+   "colours": [
+    "Black",
+    "White",
+    "Mist Blue",
+    "Sage",
+    "Lavender"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 17"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch Super Retina XDR, ProMotion 120Hz, Always-On"
+    },
+    {
+     "label": "Chip",
+     "value": "A19"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP Fusion Main · 48MP Ultra Wide"
+    },
+    {
+     "label": "Front camera",
+     "value": "18MP Center Stage"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, White, Mist Blue, Sage, Lavender"
+    },
+    {
+     "label": "Configurations",
+     "value": "256GB · 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.3-inch Super Retina XDR, ProMotion 120Hz, Always-On",
+    "Chip: A19",
+    "48MP Fusion Main · 48MP Ultra Wide",
+    "Front camera: 18MP Center Stage"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-14T07:31:32+04:00"
+  }
+ ],
+ "ready": [
+  "apple-iphone-18-pro-max",
+  "apple-iphone-16e",
+  "apple-iphone-17"
+ ]
+}
