@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T07:32:02+04:00",
+ "rotation_slot": 2,
+ "candidates": [
+  {
+   "slug": "oneplus-watch-lite",
+   "name": "OnePlus Watch Lite",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-lite/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch9",
+   "name": "Samsung Galaxy Watch9",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch9/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-series-12",
+   "name": "Apple Watch Series 12 (GPS)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-series-12/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-watch-4",
+   "name": "OnePlus Watch 4",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-4/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch-ultra-2",
+   "name": "Samsung Galaxy Watch Ultra 2",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch-ultra-2/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-13",
+   "name": "OnePlus 13 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-13/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 13 5G",
+   "image": "images/noorix/2026-12-15-oneplus-13.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-15-oneplus-13.png",
+   "image_sha256": "7f2e69214941dc9648122781ba9a2f6525e227d70a1de70a02e45ab3dd7c9c35",
+   "image_bytes": 483155,
+   "product_photo": "assets/noorix-products/oneplus-13.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-13.png",
+   "prices": [
+    {
+     "variant": "16GB / 512GB",
+     "aed": 2550
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 2550
+    }
+   ],
+   "colours": [
+    "Black Eclipse",
+    "Midnight Ocean"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 13"
+    },
+    {
+     "label": "Display",
+     "value": "6.82-inch QHD+ LTPO ProXDR, up to 120Hz, Ceramic Guard"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8 Elite"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main · 50MP 3x periscope telephoto · 50MP ultra-wide (Hasselblad)"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,000mAh · 100W SUPERVOOC · 50W AIRVOOC wireless"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 512GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual physical nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "Water & dust",
+     "value": "IP68 / IP69"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 15 (Android 15)"
+    },
+    {
+     "label": "Weight",
+     "value": "210 g"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Black Eclipse, Midnight Ocean"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.82-inch QHD+ LTPO ProXDR, up to 120Hz, Ceramic Guard",
+    "Qualcomm Snapdragon 8 Elite",
+    "50MP main · 50MP 3x periscope telephoto · 50MP ultra-wide (Hasselblad)",
+    "Front camera: 32MP",
+    "6,000mAh · 100W SUPERVOOC · 50W AIRVOOC wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-15T07:31:58+04:00"
+  },
+  {
+   "slug": "oneplus-8t",
+   "name": "OnePlus 8T 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-8t/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 8T 5G",
+   "image": "images/noorix/2026-12-15-oneplus-8t.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-15-oneplus-8t.png",
+   "image_sha256": "d2c402fe02929e1f56903a09f9d2055480fe2c8130b58afde862d49d8d5e1c93",
+   "image_bytes": 402771,
+   "product_photo": "assets/noorix-products/oneplus-8t.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-8t.png",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 990
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 990
+    }
+   ],
+   "colours": [
+    "Lunar Silver",
+    "Aquamarine Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 8T"
+    },
+    {
+     "label": "Display",
+     "value": "6.55-inch FHD+ Fluid AMOLED, 120Hz, HDR10+"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 865"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP main (OIS) · 16MP ultra-wide · 5MP macro · 2MP monochrome"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,500mAh · 65W Warp Charge"
+    },
+    {
+     "label": "Memory",
+     "value": "12GB RAM · 256GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 11 (Android 11)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Lunar Silver, Aquamarine Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Processor: Qualcomm Snapdragon 865",
+    "48MP main (OIS) · 16MP ultra-wide · 5MP macro · 2MP monochrome",
+    "Front camera: 16MP",
+    "4,500mAh · 65W Warp Charge",
+    "12GB RAM · 256GB storage"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-15T07:32:00+04:00"
+  },
+  {
+   "slug": "oneplus-10-pro",
+   "name": "OnePlus 10 Pro 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10-pro/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 10 Pro 5G",
+   "image": "images/noorix/2026-12-15-oneplus-10-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-15-oneplus-10-pro.png",
+   "image_sha256": "ac762e7813e056d869e7483c046ee928fb4c10fe3a0f98e31ca3a7e2ea891619",
+   "image_bytes": 436491,
+   "product_photo": "assets/noorix-products/oneplus-10-pro.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-10-pro.png",
+   "prices": [
+    {
+     "variant": "8GB / 128GB",
+     "aed": 890
+    },
+    {
+     "variant": "12GB / 256GB",
+     "aed": 1100
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "128GB",
+     "edition": "Single SIM · sealed box",
+     "price": 890
+    },
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "edition": "Dual SIM · with box",
+     "price": 1100
+    }
+   ],
+   "colours": [
+    "Volcanic Black",
+    "Emerald Forest"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 10 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch QHD+ (1440 × 3216) LTPO 2.0 AMOLED, 1–120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8 Gen 1"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP main (OIS) · 50MP ultra-wide · 8MP 3.3x telephoto, Hasselblad Camera for Mobile"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 80W SUPERVOOC (65W on North American units) · 50W AIRVOOC wireless"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB / 128GB or 12GB / 256GB"
+    },
+    {
+     "label": "SIM",
+     "value": "8GB / 128GB: single SIM · 12GB / 256GB: dual SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 12 (Android 12)"
+    },
+    {
+     "label": "Condition",
+     "value": "8GB / 128GB: brand new, complete sealed box · 12GB / 256GB: brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Volcanic Black, Emerald Forest"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 128GB / Single SIM · sealed box · 12GB RAM / 256GB / Dual SIM · with box"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch QHD+ (1440 × 3216) LTPO 2.0 AMOLED, 1–120Hz",
+    "Qualcomm Snapdragon 8 Gen 1",
+    "48MP main (OIS) · 50MP ultra-wide · 8MP 3.3x telephoto, Hasselblad Camera for Mobile",
+    "Front camera: 32MP",
+    "5,000mAh · 80W SUPERVOOC (65W on North American units) · 50W AIRVOOC wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-15T07:32:01+04:00"
+  }
+ ],
+ "ready": [
+  "oneplus-13",
+  "oneplus-8t",
+  "oneplus-10-pro"
+ ]
+}
