@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T06:38:52+04:00",
+ "rotation_slot": 3,
+ "candidates": [
+  {
+   "slug": "oneplus-15r",
+   "name": "OnePlus 15R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-15r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 15R 5G",
+   "image": "images/noorix/2026-12-16-oneplus-15r.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-16-oneplus-15r.png",
+   "image_sha256": "a076ae94989e088e314112764919323ff2bf3a6fb8f7e0082129f0385fec771c",
+   "image_bytes": 406052,
+   "product_photo": "assets/noorix-products/oneplus-15r.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-15r.png",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 2099
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 2149
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 2099
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 2149
+    }
+   ],
+   "colours": [
+    "Charcoal Black",
+    "Mint Breeze"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 15R"
+    },
+    {
+     "label": "Display",
+     "value": "6.83-inch 1.5K AMOLED, 165Hz, 3200Hz touch response"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8 Gen 5"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main · 8MP ultra-wide"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "7,400mAh · 80W SUPERVOOC"
+    },
+    {
+     "label": "Weight",
+     "value": "218 g"
+    },
+    {
+     "label": "OS",
+     "value": "OxygenOS 16 (Android 16)"
+    },
+    {
+     "label": "Colours",
+     "value": "Charcoal Black, Mint Breeze"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.83-inch 1.5K AMOLED, 165Hz, 3200Hz touch response",
+    "Processor: Snapdragon 8 Gen 5",
+    "50MP main · 8MP ultra-wide",
+    "Front camera: 32MP",
+    "7,400mAh · 80W SUPERVOOC"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-16T06:38:48+04:00"
+  },
+  {
+   "slug": "oneplus-15",
+   "name": "OnePlus 15 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-15/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 15 5G",
+   "image": "images/noorix/2026-12-16-oneplus-15.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-16-oneplus-15.png",
+   "image_sha256": "e831dd757a9c116e98efb29f339e59162ce0a134f0c27ca34523d75e8f1a9356",
+   "image_bytes": 356073,
+   "product_photo": "assets/noorix-products/oneplus-15.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-15.png",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 2899
+    },
+    {
+     "variant": "16GB / 512GB",
+     "aed": 3199
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 2899
+    },
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 3199
+    }
+   ],
+   "colours": [
+    "Infinite Black",
+    "Sand Storm",
+    "Ultra Violet"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 15"
+    },
+    {
+     "label": "Display",
+     "value": "6.78-inch 1.5K LTPO AMOLED, up to 165Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8 Elite Gen 5"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main · 50MP periscope telephoto · 50MP ultra-wide"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "7,300mAh · 120W SUPERVOOC · 50W wireless"
+    },
+    {
+     "label": "OS",
+     "value": "OxygenOS 16 (Android 16)"
+    },
+    {
+     "label": "Connectivity",
+     "value": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, eSIM + nano-SIM"
+    },
+    {
+     "label": "Colours",
+     "value": "Infinite Black, Sand Storm, Ultra Violet"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB · 16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.78-inch 1.5K LTPO AMOLED, up to 165Hz",
+    "Snapdragon 8 Elite Gen 5",
+    "50MP main · 50MP periscope telephoto · 50MP ultra-wide",
+    "Front camera: 32MP",
+    "7,300mAh · 120W SUPERVOOC · 50W wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-16T06:38:50+04:00"
+  },
+  {
+   "slug": "oneplus-11",
+   "name": "OnePlus 11 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-11/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 11 5G",
+   "image": "images/noorix/2026-12-16-oneplus-11.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-16-oneplus-11.png",
+   "image_sha256": "29b5eaf8b5318d67a0ebeb56b739181f9036ee43a77d1736511b97c7421ec5b8",
+   "image_bytes": 418174,
+   "product_photo": "assets/noorix-products/oneplus-11.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-11.png",
+   "prices": [
+    {
+     "variant": "16GB / 256GB",
+     "aed": 1150
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 1150
+    }
+   ],
+   "colours": [
+    "Titan Black",
+    "Eternal Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 11"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch QHD+ (1440 × 3216) LTPO3 AMOLED, 1–120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8 Gen 2"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main (Sony IMX890, OIS) · 48MP ultra-wide · 32MP 2x portrait telephoto, Hasselblad"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 100W SUPERVOOC (80W on North American units)"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 256GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 13 (Android 13)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Titan Black, Eternal Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch QHD+ (1440 × 3216) LTPO3 AMOLED, 1–120Hz",
+    "Qualcomm Snapdragon 8 Gen 2",
+    "50MP main (Sony IMX890, OIS) · 48MP ultra-wide · 32MP 2x portrait telephoto, Hasselblad",
+    "Front camera: 16MP",
+    "5,000mAh · 100W SUPERVOOC (80W on North American units)"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-16T06:38:51+04:00"
+  }
+ ],
+ "ready": [
+  "oneplus-15r",
+  "oneplus-15",
+  "oneplus-11"
+ ]
+}
