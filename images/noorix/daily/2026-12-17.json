@@ -1,0 +1,542 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T06:39:46+04:00",
+ "rotation_slot": 4,
+ "candidates": [
+  {
+   "slug": "belkin-45w-wall-charger-cable",
+   "name": "Belkin 45W USB-C Wall Charger + Cable",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-45w-wall-charger-cable/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-35w-dual-usb-c-power-adapter",
+   "name": "Apple 35W Dual USB-C Port Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-35w-dual-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-max-2",
+   "name": "Apple AirPods Max 2",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-max-2/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-20w-usb-c-power-adapter",
+   "name": "Apple 20W USB-C Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-20w-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-magnetic-fast-charger-usb-c",
+   "name": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-watch-magnetic-fast-charger-usb-c/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-wireless-charger-duo",
+   "name": "Samsung Super Fast Wireless Charger Duo",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-wireless-charger-duo/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-25w-power-adapter",
+   "name": "Samsung 25W Travel Adapter (without cable)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-25w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-boostcharge-26000mah-power-bank",
+   "name": "Belkin BoostCharge 26,000mAh Power Bank",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-boostcharge-26000mah-power-bank/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-240w-usb-c-charge-cable-2m",
+   "name": "Apple 240W USB-C Charge Cable (2 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-240w-usb-c-charge-cable-2m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-buds4-pro",
+   "name": "Samsung Galaxy Buds4 Pro",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-galaxy-buds4-pro/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-supervooc-120w-power-adapter",
+   "name": "OnePlus SUPERVOOC 120W Power Adapter",
+   "brand": "OnePlus",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/oneplus-supervooc-120w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-4",
+   "name": "Apple AirPods 4",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-4/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-qi2-3-in-1-foldable-charger",
+   "name": "Belkin Qi2 3-in-1 Magnetic Foldable Charger",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-qi2-3-in-1-foldable-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-45w-power-adapter-with-cable",
+   "name": "Samsung 45W Travel Adapter with USB-C Cable",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-45w-power-adapter-with-cable/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-5-wireless-charging-case",
+   "name": "Apple AirPods 5 with Wireless Charging Case",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5-wireless-charging-case/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-buds4",
+   "name": "Samsung Galaxy Buds4",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-galaxy-buds4/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-40w-dynamic-power-adapter",
+   "name": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-40w-dynamic-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-magsafe-charger-1m",
+   "name": "Apple MagSafe Charger (1 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-magsafe-charger-1m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "name": "Apple AirPods 4 with Active Noise Cancellation",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-4-anc/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-magnet-wireless-charger",
+   "name": "Samsung Magnet Wireless Charger (EP-P2900)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-magnet-wireless-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-air-magsafe-battery",
+   "name": "Apple iPhone Air MagSafe Battery",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-iphone-air-magsafe-battery/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-5",
+   "name": "Apple AirPods 5",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-wireless-car-charger",
+   "name": "Samsung Wireless Car Charger",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-wireless-car-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-65w-power-adapter-trio",
+   "name": "Samsung 65W Power Adapter Trio",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-65w-power-adapter-trio/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "momax-magnetic-wireless-car-charger-mount",
+   "name": "Momax Magnetic Wireless Car Charger Mount",
+   "brand": "Momax",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/momax-magnetic-wireless-car-charger-mount/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oppo-a6",
+   "name": "OPPO A6 5G",
+   "brand": "OPPO",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oppo-a6/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "OPPO A6 5G",
+   "image": "images/noorix/2026-12-17-oppo-a6.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-17-oppo-a6.png",
+   "image_sha256": "1c5a56eda4f3276e59905591c4d8131b7b28f01d866723064a7781e7d7c70b24",
+   "image_bytes": 265889,
+   "product_photo": "assets/noorix-products/oppo-a6.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oppo-a6.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1081
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1081
+    }
+   ],
+   "colours": [
+    "Sapphire Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OPPO"
+    },
+    {
+     "label": "Model",
+     "value": "A6 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.75-inch LCD, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Dimensity 6300"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP + 2MP"
+    },
+    {
+     "label": "Battery",
+     "value": "7,000mAh · 45W"
+    },
+    {
+     "label": "Durability",
+     "value": "IP69"
+    },
+    {
+     "label": "Colours",
+     "value": "Sapphire Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.75-inch LCD, 120Hz",
+    "Processor: MediaTek Dimensity 6300",
+    "Rear cameras: 50MP + 2MP",
+    "Battery: 7,000mAh · 45W",
+    "Durability: IP69"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-17T06:39:43+04:00"
+  },
+  {
+   "slug": "vivo-x300-ultra",
+   "name": "vivo X300 Ultra 5G",
+   "brand": "vivo",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/vivo-x300-ultra/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "vivo X300 Ultra 5G",
+   "image": "images/noorix/2026-12-17-vivo-x300-ultra.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-17-vivo-x300-ultra.png",
+   "image_sha256": "044fb3a4d7f7d9f563b37d496713e735a2cff7f0b492dc1d9e380661d2800921",
+   "image_bytes": 326710,
+   "product_photo": "assets/noorix-products/vivo-x300-ultra.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/vivo-x300-ultra.webp",
+   "prices": [
+    {
+     "variant": "16GB / 512GB",
+     "aed": 5799
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 5799
+    }
+   ],
+   "colours": [
+    "Black",
+    "Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "vivo"
+    },
+    {
+     "label": "Model",
+     "value": "X300 Ultra"
+    },
+    {
+     "label": "Display",
+     "value": "6.82-inch AMOLED, 3168 × 1440"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8 Elite Gen 5"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "200MP + 50MP + 200MP + 5MP (ZEISS)"
+    },
+    {
+     "label": "Front camera",
+     "value": "50MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,600mAh · 100W wired · 40W wireless"
+    },
+    {
+     "label": "OS",
+     "value": "OriginOS 6 (Android 16)"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.82-inch AMOLED, 3168 × 1440",
+    "Snapdragon 8 Elite Gen 5",
+    "200MP + 50MP + 200MP + 5MP (ZEISS)",
+    "Front camera: 50MP",
+    "6,600mAh · 100W wired · 40W wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-17T06:39:45+04:00"
+  },
+  {
+   "slug": "vivo-y31s",
+   "name": "vivo Y31s 5G",
+   "brand": "vivo",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/vivo-y31s/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "vivo Y31s 5G",
+   "image": "images/noorix/2026-12-17-vivo-y31s.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-17-vivo-y31s.png",
+   "image_sha256": "bf3a4b0659ae41e8e6ca63226158bb2eaac3950034c8f02032f8f01bceac7c1a",
+   "image_bytes": 323271,
+   "product_photo": "assets/noorix-products/vivo-y31s.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/vivo-y31s.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1249
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1249
+    }
+   ],
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "vivo"
+    },
+    {
+     "label": "Model",
+     "value": "Y31s 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.72-inch FHD+ LCD, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 4 Gen 2"
+    },
+    {
+     "label": "Rear camera",
+     "value": "50MP"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,500mAh · 44W"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68 & IP69"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, White"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.72-inch FHD+ LCD, 120Hz",
+    "Processor: Snapdragon 4 Gen 2",
+    "Rear camera: 50MP",
+    "Front camera: 32MP",
+    "Battery: 6,500mAh · 44W"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-17T06:39:46+04:00"
+  }
+ ],
+ "ready": [
+  "oppo-a6",
+  "vivo-x300-ultra",
+  "vivo-y31s"
+ ]
+}
