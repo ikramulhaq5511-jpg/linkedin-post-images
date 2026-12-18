@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T06:39:37+04:00",
+ "rotation_slot": 5,
+ "candidates": [
+  {
+   "slug": "vivo-v70",
+   "name": "vivo V70 5G",
+   "brand": "vivo",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/vivo-v70/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "vivo V70 5G",
+   "image": "images/noorix/2026-12-18-vivo-v70.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-18-vivo-v70.png",
+   "image_sha256": "8b859e44a434e6d0476ad5eb8a2b87fbcc17b80add11ae0e8e7c310a2e75d8bc",
+   "image_bytes": 330567,
+   "product_photo": "assets/noorix-products/vivo-v70.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/vivo-v70.webp",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 2125
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 2125
+    }
+   ],
+   "colours": [
+    "Black",
+    "Brown"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "vivo"
+    },
+    {
+     "label": "Model",
+     "value": "V70"
+    },
+    {
+     "label": "Display",
+     "value": "6.59-inch AMOLED, 1.5K"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 7 Gen 4"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP + 50MP + 8MP"
+    },
+    {
+     "label": "Front camera",
+     "value": "50MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,500mAh"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68 / IP69"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Brown"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.59-inch AMOLED, 1.5K",
+    "Processor: Snapdragon 7 Gen 4",
+    "Rear cameras: 50MP + 50MP + 8MP",
+    "Front camera: 50MP",
+    "Battery: 6,500mAh"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-18T06:39:33+04:00"
+  },
+  {
+   "slug": "redmi-15c",
+   "name": "Xiaomi Redmi 15C 4G",
+   "brand": "Redmi",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/redmi-15c/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "Xiaomi Redmi 15C 4G",
+   "image": "images/noorix/2026-12-18-redmi-15c.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-18-redmi-15c.png",
+   "image_sha256": "483e3d387a927eb1c66e00657451ff45c6cd674d428d4c3fd4d435f2c500b796",
+   "image_bytes": 458576,
+   "product_photo": "assets/noorix-products/redmi-15c.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/redmi-15c.png",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 450
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 450
+    }
+   ],
+   "colours": [
+    "Midnight Black",
+    "Moonlight Blue",
+    "Mint Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Redmi"
+    },
+    {
+     "label": "Model",
+     "value": "Redmi 15C"
+    },
+    {
+     "label": "Display",
+     "value": "6.9-inch HD+ (1600 × 720), up to 120Hz, 810 nits HBM"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Helio G81-Ultra, octa-core up to 2.0GHz"
+    },
+    {
+     "label": "Rear camera",
+     "value": "50MP main (f/1.8) + auxiliary lens"
+    },
+    {
+     "label": "Front camera",
+     "value": "8MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,000mAh · 33W fast charging · USB-C"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB RAM · 256GB storage · microSD up to 1TB"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM + microSD"
+    },
+    {
+     "label": "Network",
+     "value": "4G LTE"
+    },
+    {
+     "label": "Water & dust",
+     "value": "IP64"
+    },
+    {
+     "label": "Other",
+     "value": "NFC · 3.5mm headphone jack · side fingerprint sensor"
+    },
+    {
+     "label": "OS",
+     "value": "Xiaomi HyperOS 2"
+    },
+    {
+     "label": "Dimensions & weight",
+     "value": "171.56 × 79.47 × 7.99 mm · 205 g"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Midnight Black, Moonlight Blue, Mint Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.9-inch HD+ (1600 × 720), up to 120Hz, 810 nits HBM",
+    "MediaTek Helio G81-Ultra, octa-core up to 2.0GHz",
+    "50MP main (f/1.8) + auxiliary lens",
+    "Front camera: 8MP",
+    "6,000mAh · 33W fast charging · USB-C"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-18T06:39:35+04:00"
+  },
+  {
+   "slug": "oppo-reno15-pro",
+   "name": "OPPO Reno15 Pro 5G",
+   "brand": "OPPO",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oppo-reno15-pro/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "OPPO Reno15 Pro 5G",
+   "image": "images/noorix/2026-12-18-oppo-reno15-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-18-oppo-reno15-pro.png",
+   "image_sha256": "2e4f95c0c99349c8f32af35157d9409f60e9fc5dbcba0474b66f9bd7cad6c98f",
+   "image_bytes": 344305,
+   "product_photo": "assets/noorix-products/oppo-reno15-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oppo-reno15-pro.webp",
+   "prices": [
+    {
+     "variant": "12GB / 512GB",
+     "aed": 2650
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 2650
+    }
+   ],
+   "colours": [
+    "Aurora Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OPPO"
+    },
+    {
+     "label": "Model",
+     "value": "Reno15 Pro 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.32-inch AMOLED, FHD+, Gorilla Glass 7i"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Dimensity 8450"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP + 200MP + 50MP"
+    },
+    {
+     "label": "Front camera",
+     "value": "50MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,200mAh · 80W SUPERVOOC"
+    },
+    {
+     "label": "OS",
+     "value": "ColorOS 16"
+    },
+    {
+     "label": "Colours",
+     "value": "Aurora Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.32-inch AMOLED, FHD+, Gorilla Glass 7i",
+    "Processor: MediaTek Dimensity 8450",
+    "Rear cameras: 50MP + 200MP + 50MP",
+    "Front camera: 50MP",
+    "6,200mAh · 80W SUPERVOOC"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-18T06:39:36+04:00"
+  }
+ ],
+ "ready": [
+  "vivo-v70",
+  "redmi-15c",
+  "oppo-reno15-pro"
+ ]
+}
