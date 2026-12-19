@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T06:36:48+04:00",
+ "rotation_slot": 6,
+ "candidates": [
+  {
+   "slug": "samsung-galaxy-z-fold8-ultra-clear-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Ultra Clear Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-ultra-clear-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "google-pixel-9a",
+   "name": "Google Pixel 9a 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-9a/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 9a 5G",
+   "image": "images/noorix/2026-12-19-google-pixel-9a.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-19-google-pixel-9a.png",
+   "image_sha256": "1832dea4020c77b585134d03de59f506a0c2e833aeaecf171f22faa3a10f5e14",
+   "image_bytes": 352960,
+   "product_photo": "assets/noorix-products/google-pixel-9a.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-9a.webp",
+   "prices": [
+    {
+     "variant": "8GB / 128GB",
+     "aed": 1469
+    },
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1559
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "128GB",
+     "price": 1469
+    },
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1559
+    }
+   ],
+   "colours": [
+    "Obsidian",
+    "Porcelain",
+    "Iris",
+    "Peony"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 9a"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch OLED"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G4 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP wide · 13MP ultrawide"
+    },
+    {
+     "label": "Front camera",
+     "value": "13MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,100mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM"
+    },
+    {
+     "label": "Colours",
+     "value": "Obsidian, Porcelain, Iris, Peony"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 128GB · 8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.3-inch OLED",
+    "Google Tensor G4 · Titan M2 security chip",
+    "Memory: 8GB RAM",
+    "48MP wide · 13MP ultrawide",
+    "Front camera: 13MP"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-19T06:36:44+04:00"
+  },
+  {
+   "slug": "google-pixel-9",
+   "name": "Google Pixel 9 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-9/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 9 5G",
+   "image": "images/noorix/2026-12-19-google-pixel-9.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-19-google-pixel-9.png",
+   "image_sha256": "0be89052e42a89562b63364dd9eaaef7d8a14d37482597000437b93d4395aa52",
+   "image_bytes": 406105,
+   "product_photo": "assets/noorix-products/google-pixel-9.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-9.webp",
+   "prices": [
+    {
+     "variant": "12GB / 128GB",
+     "aed": 1969
+    },
+    {
+     "variant": "12GB / 256GB",
+     "aed": 2259
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "128GB",
+     "price": 1969
+    },
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 2259
+    }
+   ],
+   "colours": [
+    "Obsidian",
+    "Porcelain",
+    "Wintergreen",
+    "Peony"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 9"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch Actua OLED"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G4 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "12GB RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP wide · 48MP ultrawide"
+    },
+    {
+     "label": "Battery",
+     "value": "4,700mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM"
+    },
+    {
+     "label": "Colours",
+     "value": "Obsidian, Porcelain, Wintergreen, Peony"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 128GB · 12GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.3-inch Actua OLED",
+    "Google Tensor G4 · Titan M2 security chip",
+    "Memory: 12GB RAM",
+    "50MP wide · 48MP ultrawide",
+    "4,700mAh (typical) · fast charging · wireless charging"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-19T06:36:45+04:00"
+  },
+  {
+   "slug": "oneplus-10r",
+   "name": "OnePlus 10R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10r/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "specs do not fit"
+  },
+  {
+   "slug": "google-pixel-10",
+   "name": "Google Pixel 10 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-10/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 10 5G",
+   "image": "images/noorix/2026-12-19-google-pixel-10.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-19-google-pixel-10.png",
+   "image_sha256": "c144b8710f08e3e208ed4b40333fcefe90541b032895cf8896521b38c3fc71f0",
+   "image_bytes": 314731,
+   "product_photo": "assets/noorix-products/google-pixel-10.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-10.webp",
+   "prices": [
+    {
+     "variant": "12GB / 128GB",
+     "aed": 2139
+    },
+    {
+     "variant": "12GB / 256GB",
+     "aed": 2399
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "128GB",
+     "price": 2139
+    },
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 2399
+    }
+   ],
+   "colours": [
+    "Indigo",
+    "Frost",
+    "Lemongrass",
+    "Obsidian"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 10"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch Actua OLED"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G5 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "12GB RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP wide · 13MP ultrawide · 10.8MP 5x telephoto"
+    },
+    {
+     "label": "Battery",
+     "value": "4,970mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM (international version; US models are eSIM-only)"
+    },
+    {
+     "label": "Colours",
+     "value": "Indigo, Frost, Lemongrass, Obsidian"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 128GB · 12GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.3-inch Actua OLED",
+    "Google Tensor G5 · Titan M2 security chip",
+    "Memory: 12GB RAM",
+    "48MP wide · 13MP ultrawide · 10.8MP 5x telephoto",
+    "4,970mAh (typical) · fast charging · wireless charging"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-19T06:36:48+04:00"
+  }
+ ],
+ "ready": [
+  "google-pixel-9a",
+  "google-pixel-9",
+  "google-pixel-10"
+ ]
+}
