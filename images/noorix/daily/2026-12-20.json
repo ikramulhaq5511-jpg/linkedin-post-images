@@ -1,0 +1,407 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T06:31:47+04:00",
+ "rotation_slot": 0,
+ "candidates": [
+  {
+   "slug": "samsung-galaxy-s26-plus",
+   "name": "Samsung Galaxy S26+ 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-s26-plus/",
+   "kicker": "Samsung at NOORIX",
+   "status": "ready",
+   "title": "Samsung Galaxy S26+ 5G",
+   "image": "images/noorix/2026-12-20-samsung-galaxy-s26-plus.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-20-samsung-galaxy-s26-plus.png",
+   "image_sha256": "ab87c50c03f62165edebc36c5bf1765c6a235bf4993fee07ef660a024ae0c536",
+   "image_bytes": 355710,
+   "product_photo": "assets/noorix-products/samsung-galaxy-s26-plus.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-s26-plus.webp",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 3299
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 3663
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 3299
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 3663
+    }
+   ],
+   "colours": [
+    "Black",
+    "White",
+    "Cobalt Violet",
+    "Sky Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy S26+"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch Dynamic LTPO AMOLED 2X, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Exynos 2600 (UAE)"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP wide · 10MP 3x telephoto · 12MP ultra-wide"
+    },
+    {
+     "label": "Front camera",
+     "value": "12MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,900mAh · 45W wired · 20W wireless"
+    },
+    {
+     "label": "Weight",
+     "value": "190 g"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, White, Cobalt Violet, Sky Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch Dynamic LTPO AMOLED 2X, 120Hz",
+    "Processor: Exynos 2600 (UAE)",
+    "50MP wide · 10MP 3x telephoto · 12MP ultra-wide",
+    "Front camera: 12MP",
+    "4,900mAh · 45W wired · 20W wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-20T06:31:38+04:00"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-carbon-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Carbon Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-carbon-magnet-case/",
+   "kicker": "Samsung at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-s26-slim-magnet-case",
+   "name": "Samsung Galaxy S26 Slim Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-s26-slim-magnet-case/",
+   "kicker": "Samsung at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-silicone-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Silicone Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-silicone-magnet-case/",
+   "kicker": "Samsung at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-s25-ultra",
+   "name": "Samsung Galaxy S25 Ultra 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-s25-ultra/",
+   "kicker": "Samsung at NOORIX",
+   "status": "ready",
+   "title": "Samsung Galaxy S25 Ultra 5G",
+   "image": "images/noorix/2026-12-20-samsung-galaxy-s25-ultra.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-20-samsung-galaxy-s25-ultra.png",
+   "image_sha256": "a3a994996a2f0e1a8dc512e6840544251e4fe4bcf366e81fdbfba6572a25f591",
+   "image_bytes": 415876,
+   "product_photo": "assets/noorix-products/samsung-galaxy-s25-ultra.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-s25-ultra.webp",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 3299
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 3799
+    },
+    {
+     "variant": "12GB / 1TB",
+     "aed": 5299
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 3299
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 3799
+    },
+    {
+     "ram": "12GB",
+     "storage": "1TB",
+     "price": 5299
+    }
+   ],
+   "colours": [
+    "Titanium Black",
+    "Titanium Silverblue",
+    "Titanium Whitesilver"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy S25 Ultra"
+    },
+    {
+     "label": "Display",
+     "value": "6.9-inch QHD+ Dynamic AMOLED 2X, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8 Elite for Galaxy"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "200MP wide · 50MP ultra-wide · 50MP 5x · 10MP 3x"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 45W wired"
+    },
+    {
+     "label": "Build",
+     "value": "Titanium frame, built-in S Pen"
+    },
+    {
+     "label": "Colours",
+     "value": "Titanium Black, Titanium Silverblue, Titanium Whitesilver"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB · 12GB RAM / 512GB · 12GB RAM / 1TB"
+    }
+   ],
+   "card_specs": [
+    "6.9-inch QHD+ Dynamic AMOLED 2X, 120Hz",
+    "Snapdragon 8 Elite for Galaxy",
+    "200MP wide · 50MP ultra-wide · 50MP 5x · 10MP 3x",
+    "Battery: 5,000mAh · 45W wired",
+    "Titanium frame, built-in S Pen"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-20T06:31:42+04:00"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-ultra-clear-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Ultra Clear Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-ultra-clear-magnet-case/",
+   "kicker": "Samsung at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-ultra-silicone-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Ultra Silicone Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-ultra-silicone-magnet-case/",
+   "kicker": "Samsung at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-z-flip8-clear-magnet-case",
+   "name": "Samsung Galaxy Z Flip8 Clear Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-flip8-clear-magnet-case/",
+   "kicker": "Samsung at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-s26-ultra",
+   "name": "Samsung Galaxy S26 Ultra 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-s26-ultra/",
+   "kicker": "Samsung at NOORIX",
+   "status": "ready",
+   "title": "Samsung Galaxy S26 Ultra 5G",
+   "image": "images/noorix/2026-12-20-samsung-galaxy-s26-ultra.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-20-samsung-galaxy-s26-ultra.png",
+   "image_sha256": "46f1c3de41d85aeb63aa156db7d61c1afd63564ba70e5e7bd6548f1cc486d953",
+   "image_bytes": 376469,
+   "product_photo": "assets/noorix-products/samsung-galaxy-s26-ultra.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-s26-ultra.webp",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 3699
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 4225
+    },
+    {
+     "variant": "16GB / 1TB",
+     "aed": 5199
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 3699
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 4225
+    },
+    {
+     "ram": "16GB",
+     "storage": "1TB",
+     "price": 5199
+    }
+   ],
+   "colours": [
+    "Black",
+    "Cobalt Violet",
+    "Sky Blue",
+    "White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy S26 Ultra"
+    },
+    {
+     "label": "Display",
+     "value": "6.9-inch Dynamic LTPO AMOLED 2X, 120Hz, Privacy Display"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8 Elite Gen 5 for Galaxy"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "200MP wide · 50MP ultra-wide · 50MP 5x periscope · 10MP 3x telephoto"
+    },
+    {
+     "label": "Front camera",
+     "value": "12MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 60W wired · 25W wireless"
+    },
+    {
+     "label": "Weight",
+     "value": "214 g"
+    },
+    {
+     "label": "S Pen",
+     "value": "Built-in"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Cobalt Violet, Sky Blue, White"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB · 12GB RAM / 512GB · 16GB RAM / 1TB"
+    }
+   ],
+   "card_specs": [
+    "6.9-inch Dynamic LTPO AMOLED 2X, 120Hz, Privacy Display",
+    "Snapdragon 8 Elite Gen 5 for Galaxy",
+    "200MP wide · 50MP ultra-wide · 50MP 5x periscope · 10MP 3x telephoto",
+    "Front camera: 12MP",
+    "5,000mAh · 60W wired · 25W wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-20T06:31:47+04:00"
+  }
+ ],
+ "ready": [
+  "samsung-galaxy-s26-plus",
+  "samsung-galaxy-s25-ultra",
+  "samsung-galaxy-s26-ultra"
+ ]
+}
