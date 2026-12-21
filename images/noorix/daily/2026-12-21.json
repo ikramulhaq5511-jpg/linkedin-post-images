@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T06:48:35+04:00",
+ "rotation_slot": 1,
+ "candidates": [
+  {
+   "slug": "apple-iphone-duo",
+   "name": "Apple iPhone Duo",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-duo/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "not in stock (PreOrder)"
+  },
+  {
+   "slug": "apple-iphone-16",
+   "name": "Apple iPhone 16",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-16/",
+   "kicker": "iPhone at NOORIX",
+   "status": "ready",
+   "title": "Apple iPhone 16",
+   "image": "images/noorix/2026-12-21-apple-iphone-16.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-21-apple-iphone-16.png",
+   "image_sha256": "06a4b69f27771e3c1863b83bc88f4e8fd5d62ffc61d25f5ce1ef9a9985c93255",
+   "image_bytes": 344490,
+   "product_photo": "assets/noorix-products/apple-iphone-16.jpg",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-16.jpg",
+   "prices": [
+    {
+     "variant": "128GB",
+     "aed": 3399
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "128GB",
+     "price": 3399
+    }
+   ],
+   "colours": [
+    "Black",
+    "White",
+    "Pink",
+    "Teal",
+    "Ultramarine"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 16"
+    },
+    {
+     "label": "Display",
+     "value": "6.1-inch Super Retina XDR OLED"
+    },
+    {
+     "label": "Chip",
+     "value": "A18"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP Fusion · 12MP Ultra Wide"
+    },
+    {
+     "label": "Controls",
+     "value": "Camera Control, Action button"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, White, Pink, Teal, Ultramarine"
+    },
+    {
+     "label": "Configurations",
+     "value": "128GB"
+    }
+   ],
+   "card_specs": [
+    "6.1-inch Super Retina XDR OLED",
+    "Chip: A18",
+    "48MP Fusion · 12MP Ultra Wide",
+    "Camera Control, Action button"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-21T06:48:27+04:00"
+  },
+  {
+   "slug": "apple-iphone-17-clear-case-magsafe",
+   "name": "Apple iPhone 17 Clear Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-clear-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-macbook-pro-14-m5",
+   "name": "Apple MacBook Pro 14-inch M5 (2025)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-pro-14-m5/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "apple-iphone-18-pro",
+   "name": "Apple iPhone 18 Pro",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-18-pro/",
+   "kicker": "iPhone at NOORIX",
+   "status": "ready",
+   "title": "Apple iPhone 18 Pro",
+   "image": "images/noorix/2026-12-21-apple-iphone-18-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-21-apple-iphone-18-pro.png",
+   "image_sha256": "d9011ccd4d5210953086b1ecb2fddcd86af369585a59bebaead358bc81dd47dc",
+   "image_bytes": 493208,
+   "product_photo": "assets/noorix-products/apple-iphone-18-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-18-pro.webp",
+   "prices": [
+    {
+     "variant": "256GB",
+     "aed": 5099
+    },
+    {
+     "variant": "1TB",
+     "aed": 7649
+    },
+    {
+     "variant": "2TB",
+     "aed": 10199
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "256GB",
+     "price": 5099
+    },
+    {
+     "storage": "512GB",
+     "price": 5949
+    },
+    {
+     "storage": "1TB",
+     "price": 7649
+    },
+    {
+     "storage": "2TB",
+     "price": 10199
+    }
+   ],
+   "colours": [
+    "Glacier",
+    "Burgundy",
+    "Silver",
+    "Black"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 18 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch LTPO Super Retina XDR OLED, 120Hz"
+    },
+    {
+     "label": "Chip",
+     "value": "A20 Pro (2nm)"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP f/1.5–4.0 Fusion Main · 48MP periscope Telephoto · 48MP Ultra Wide"
+    },
+    {
+     "label": "Front camera",
+     "value": "18MP Center Stage"
+    },
+    {
+     "label": "Battery",
+     "value": "4,056mAh · up to 36 hours video playback"
+    },
+    {
+     "label": "Weight",
+     "value": "211 g"
+    },
+    {
+     "label": "SIM",
+     "value": "eSIM only (UAE)"
+    },
+    {
+     "label": "Colours",
+     "value": "Glacier, Burgundy, Silver, Black"
+    },
+    {
+     "label": "Configurations",
+     "value": "256GB · 512GB · 1TB · 2TB"
+    }
+   ],
+   "card_specs": [
+    "6.3-inch LTPO Super Retina XDR OLED, 120Hz",
+    "Chip: A20 Pro (2nm)",
+    "48MP f/1.5–4.0 Fusion Main · 48MP periscope Telephoto · 48MP Ultra Wide",
+    "Front camera: 18MP Center Stage",
+    "4,056mAh · up to 36 hours video playback"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-21T06:48:31+04:00"
+  },
+  {
+   "slug": "apple-iphone-17-pro-silicone-case-magsafe",
+   "name": "Apple iPhone 17 Pro Silicone Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-silicone-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-air-case-magsafe",
+   "name": "Apple iPhone Air Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-air-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17-pro",
+   "name": "Apple iPhone 17 Pro",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro/",
+   "kicker": "iPhone at NOORIX",
+   "status": "ready",
+   "title": "Apple iPhone 17 Pro",
+   "image": "images/noorix/2026-12-21-apple-iphone-17-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-21-apple-iphone-17-pro.png",
+   "image_sha256": "648af6f2f5be80981fdcd4753518ccf54e1523cc23a314a50c54edaadc9efcb2",
+   "image_bytes": 446766,
+   "product_photo": "assets/noorix-products/apple-iphone-17-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-17-pro.webp",
+   "prices": [
+    {
+     "variant": "256GB",
+     "aed": 4299
+    },
+    {
+     "variant": "512GB",
+     "aed": 5549
+    },
+    {
+     "variant": "1TB",
+     "aed": 6399
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "256GB",
+     "price": 4299
+    },
+    {
+     "storage": "512GB",
+     "price": 5549
+    },
+    {
+     "storage": "1TB",
+     "price": 6399
+    }
+   ],
+   "colours": [
+    "Cosmic Orange",
+    "Deep Blue",
+    "Silver"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 17 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch Super Retina XDR, ProMotion 120Hz, Always-On"
+    },
+    {
+     "label": "Chip",
+     "value": "A19 Pro"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP Fusion Main · 48MP Ultra Wide · 48MP Telephoto"
+    },
+    {
+     "label": "Front camera",
+     "value": "18MP Center Stage"
+    },
+    {
+     "label": "Build",
+     "value": "Aluminium unibody, Ceramic Shield 2"
+    },
+    {
+     "label": "Colours",
+     "value": "Cosmic Orange, Deep Blue, Silver"
+    },
+    {
+     "label": "Configurations",
+     "value": "256GB · 512GB · 1TB"
+    }
+   ],
+   "card_specs": [
+    "6.3-inch Super Retina XDR, ProMotion 120Hz, Always-On",
+    "Chip: A19 Pro",
+    "48MP Fusion Main · 48MP Ultra Wide · 48MP Telephoto",
+    "Front camera: 18MP Center Stage",
+    "Aluminium unibody, Ceramic Shield 2"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-21T06:48:35+04:00"
+  }
+ ],
+ "ready": [
+  "apple-iphone-16",
+  "apple-iphone-18-pro",
+  "apple-iphone-17-pro"
+ ]
+}
