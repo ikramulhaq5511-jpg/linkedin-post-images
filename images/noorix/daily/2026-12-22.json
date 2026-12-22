@@ -1,0 +1,417 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T06:45:52+04:00",
+ "rotation_slot": 2,
+ "candidates": [
+  {
+   "slug": "oneplus-watch-4",
+   "name": "OnePlus Watch 4",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-4/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-watch-lite",
+   "name": "OnePlus Watch Lite",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-lite/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch9",
+   "name": "Samsung Galaxy Watch9",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch9/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-series-12",
+   "name": "Apple Watch Series 12 (GPS)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-series-12/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch-ultra-2",
+   "name": "Samsung Galaxy Watch Ultra 2",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch-ultra-2/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-13r",
+   "name": "OnePlus 13R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-13r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 13R 5G",
+   "image": "images/noorix/2026-12-22-oneplus-13r.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-22-oneplus-13r.png",
+   "image_sha256": "b13187d883d6f33f3aac2aa3db16dc23f0193ee7bed62edd0b3a48afc0b34486",
+   "image_bytes": 452352,
+   "product_photo": "assets/noorix-products/oneplus-13r.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-13r.png",
+   "prices": [
+    {
+     "variant": "16GB / 512GB",
+     "aed": 1650
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 1650
+    }
+   ],
+   "colours": [
+    "Nebula Noir",
+    "Astral Trail"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 13R"
+    },
+    {
+     "label": "Display",
+     "value": "6.78-inch 1.5K LTPO AMOLED, up to 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8 Gen 3"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main (OIS) · 50MP 2x telephoto · 8MP ultra-wide"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,000mAh · 80W SUPERVOOC"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 512GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual physical nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "Water & dust",
+     "value": "IP65"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 15 (Android 15)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Nebula Noir, Astral Trail"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.78-inch 1.5K LTPO AMOLED, up to 120Hz",
+    "Qualcomm Snapdragon 8 Gen 3",
+    "50MP main (OIS) · 50MP 2x telephoto · 8MP ultra-wide",
+    "Front camera: 16MP",
+    "6,000mAh · 80W SUPERVOOC"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-22T06:45:47+04:00"
+  },
+  {
+   "slug": "oneplus-8",
+   "name": "OnePlus 8 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-8/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 8 5G",
+   "image": "images/noorix/2026-12-22-oneplus-8.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-22-oneplus-8.png",
+   "image_sha256": "064e33326246fbea276765d88ddeafb3f6f2ce668ca27c58044a3bc08127d1d2",
+   "image_bytes": 292317,
+   "product_photo": "assets/noorix-products/oneplus-8.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-8.webp",
+   "prices": [
+    {
+     "variant": "8GB / 128GB",
+     "aed": 850
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "128GB",
+     "price": 850
+    }
+   ],
+   "colours": [
+    "Onyx Black",
+    "Glacial Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 8"
+    },
+    {
+     "label": "Display",
+     "value": "6.55-inch FHD+ Fluid AMOLED, 90Hz, HDR10+"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 865"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP main (OIS) · 16MP ultra-wide · 2MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,300mAh · 30W Warp Charge 30T"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB RAM · 128GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 10 (Android 10)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Onyx Black, Glacial Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 128GB"
+    }
+   ],
+   "card_specs": [
+    "Processor: Qualcomm Snapdragon 865",
+    "48MP main (OIS) · 16MP ultra-wide · 2MP macro",
+    "Front camera: 16MP",
+    "4,300mAh · 30W Warp Charge 30T",
+    "Memory: 8GB RAM · 128GB storage"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-22T06:45:49+04:00"
+  },
+  {
+   "slug": "oneplus-10r",
+   "name": "OnePlus 10R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "skipped",
+   "reason": "specs do not fit"
+  },
+  {
+   "slug": "oneplus-8-pro",
+   "name": "OnePlus 8 Pro 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-8-pro/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 8 Pro 5G",
+   "image": "images/noorix/2026-12-22-oneplus-8-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-22-oneplus-8-pro.png",
+   "image_sha256": "6e2dc7c2c4b7e9663935088ce6e25a53ad073f7ace33cee13c7564a89f4c5b6d",
+   "image_bytes": 304108,
+   "product_photo": "assets/noorix-products/oneplus-8-pro.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-8-pro.png",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 890
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 890
+    }
+   ],
+   "colours": [
+    "Onyx Black",
+    "Ultramarine Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 8 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.78-inch QHD+ (1440 × 3168) Fluid AMOLED, 120Hz, HDR10+"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 865"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP main (OIS) · 48MP ultra-wide · 8MP 3x telephoto · 5MP colour filter"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,510mAh · 30W Warp Charge 30T · 30W wireless"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB RAM · 256GB storage (supplied configuration — see note)"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Version",
+     "value": "Supplied as Dual SIM Global Version (supplier description)"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "Water & dust",
+     "value": "IP68"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 10 (Android 10)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Onyx Black, Ultramarine Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Processor: Qualcomm Snapdragon 865",
+    "48MP main (OIS) · 48MP ultra-wide · 8MP 3x telephoto · 5MP colour filter",
+    "Front camera: 16MP",
+    "4,510mAh · 30W Warp Charge 30T · 30W wireless",
+    "8GB RAM · 256GB storage (supplied configuration — see note)"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-22T06:45:51+04:00"
+  }
+ ],
+ "ready": [
+  "oneplus-13r",
+  "oneplus-8",
+  "oneplus-8-pro"
+ ]
+}
