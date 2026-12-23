@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T06:43:53+04:00",
+ "rotation_slot": 3,
+ "candidates": [
+  {
+   "slug": "oneplus-12",
+   "name": "OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-12/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "skipped",
+   "reason": "text does not fit: 'OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery'"
+  },
+  {
+   "slug": "oneplus-10r",
+   "name": "OnePlus 10R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "skipped",
+   "reason": "specs do not fit"
+  },
+  {
+   "slug": "samsung-65w-power-adapter-trio",
+   "name": "Samsung 65W Power Adapter Trio",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-65w-power-adapter-trio/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-240w-usb-c-charge-cable-2m",
+   "name": "Apple 240W USB-C Charge Cable (2 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-240w-usb-c-charge-cable-2m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-max-2",
+   "name": "Apple AirPods Max 2",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-max-2/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-5",
+   "name": "Apple AirPods 5",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-supervooc-120w-power-adapter",
+   "name": "OnePlus SUPERVOOC 120W Power Adapter",
+   "brand": "OnePlus",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/oneplus-supervooc-120w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-boostcharge-26000mah-power-bank",
+   "name": "Belkin BoostCharge 26,000mAh Power Bank",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-boostcharge-26000mah-power-bank/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-magnet-wireless-charger",
+   "name": "Samsung Magnet Wireless Charger (EP-P2900)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-magnet-wireless-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "momax-magnetic-wireless-car-charger-mount",
+   "name": "Momax Magnetic Wireless Car Charger Mount",
+   "brand": "Momax",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/momax-magnetic-wireless-car-charger-mount/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-qi2-3-in-1-foldable-charger",
+   "name": "Belkin Qi2 3-in-1 Magnetic Foldable Charger",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-qi2-3-in-1-foldable-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-air-magsafe-battery",
+   "name": "Apple iPhone Air MagSafe Battery",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-iphone-air-magsafe-battery/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-4",
+   "name": "Apple AirPods 4",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-4/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-40w-dynamic-power-adapter",
+   "name": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-40w-dynamic-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-45w-wall-charger-cable",
+   "name": "Belkin 45W USB-C Wall Charger + Cable",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-45w-wall-charger-cable/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-wireless-charger-duo",
+   "name": "Samsung Super Fast Wireless Charger Duo",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-wireless-charger-duo/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-magnetic-fast-charger-usb-c",
+   "name": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-watch-magnetic-fast-charger-usb-c/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "name": "Apple AirPods 4 with Active Noise Cancellation",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-4-anc/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-45w-power-adapter-with-cable",
+   "name": "Samsung 45W Travel Adapter with USB-C Cable",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-45w-power-adapter-with-cable/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-wireless-car-charger",
+   "name": "Samsung Wireless Car Charger",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-wireless-car-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-magsafe-charger-1m",
+   "name": "Apple MagSafe Charger (1 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-magsafe-charger-1m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-buds4-pro",
+   "name": "Samsung Galaxy Buds4 Pro",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-galaxy-buds4-pro/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-35w-dual-usb-c-power-adapter",
+   "name": "Apple 35W Dual USB-C Port Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-35w-dual-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-buds4",
+   "name": "Samsung Galaxy Buds4",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-galaxy-buds4/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-5-wireless-charging-case",
+   "name": "Apple AirPods 5 with Wireless Charging Case",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5-wireless-charging-case/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-25w-power-adapter",
+   "name": "Samsung 25W Travel Adapter (without cable)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-25w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-20w-usb-c-power-adapter",
+   "name": "Apple 20W USB-C Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-20w-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "google-pixel-10a",
+   "name": "Google Pixel 10a 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-10a/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 10a 5G",
+   "image": "images/noorix/2026-12-23-google-pixel-10a.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-23-google-pixel-10a.png",
+   "image_sha256": "1967a74b4958c50bec32ccd2140d8ab845fe2b5f343d46e65d624ba5b856ebfc",
+   "image_bytes": 279969,
+   "product_photo": "assets/noorix-products/google-pixel-10a.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-10a.webp",
+   "prices": [
+    {
+     "variant": "8GB / 128GB",
+     "aed": 1649
+    },
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1839
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "128GB",
+     "price": 1649
+    },
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1839
+    }
+   ],
+   "colours": [
+    "Lavender",
+    "Berry",
+    "Fog",
+    "Obsidian"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 10a"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch OLED"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G4 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP wide · 13MP ultrawide"
+    },
+    {
+     "label": "Front camera",
+     "value": "13MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,100mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM"
+    },
+    {
+     "label": "Colours",
+     "value": "Lavender, Berry, Fog, Obsidian"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 128GB · 8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.3-inch OLED",
+    "Google Tensor G4 · Titan M2 security chip",
+    "Memory: 8GB RAM",
+    "48MP wide · 13MP ultrawide",
+    "Front camera: 13MP"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-23T06:43:51+04:00"
+  },
+  {
+   "slug": "google-pixel-9-pro-fold",
+   "name": "Google Pixel 9 Pro Fold 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-9-pro-fold/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "product photo too small on card (230x530)"
+  },
+  {
+   "slug": "google-pixel-11-pro",
+   "name": "Google Pixel 11 Pro 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-11-pro/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "text outside its area: 'spec' (733, 923, 1110, 951) not in (685, 390, 1140, 950)"
+  }
+ ],
+ "ready": [
+  "google-pixel-10a"
+ ]
+}
