@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:43:23+04:00",
+ "rotation_slot": 5,
+ "candidates": [
+  {
+   "slug": "xiaomi-17-ultra",
+   "name": "Xiaomi 17 Ultra 5G",
+   "brand": "Xiaomi",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/xiaomi-17-ultra/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "Xiaomi 17 Ultra 5G",
+   "image": "images/noorix/2026-12-25-xiaomi-17-ultra.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-25-xiaomi-17-ultra.png",
+   "image_sha256": "ae3bed5f70442d6c8dec0dc142b78404dff597b5717acd0c740f293a1d796f71",
+   "image_bytes": 370908,
+   "product_photo": "assets/noorix-products/xiaomi-17-ultra.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/xiaomi-17-ultra.webp",
+   "prices": [
+    {
+     "variant": "16GB / 512GB",
+     "aed": 4999
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 4999
+    }
+   ],
+   "colours": [
+    "Black"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Xiaomi"
+    },
+    {
+     "label": "Model",
+     "value": "Xiaomi 17 Ultra"
+    },
+    {
+     "label": "Display",
+     "value": "6.9-inch OLED, 2608 × 1200"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8 Elite Gen 5"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP + 200MP (75–100mm optical zoom) + 50MP, Leica"
+    },
+    {
+     "label": "Front camera",
+     "value": "50MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,000mAh · 90W wired · 50W wireless"
+    },
+    {
+     "label": "OS",
+     "value": "Xiaomi HyperOS 3"
+    },
+    {
+     "label": "Colours",
+     "value": "Black"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.9-inch OLED, 2608 × 1200",
+    "Snapdragon 8 Elite Gen 5",
+    "50MP + 200MP (75–100mm optical zoom) + 50MP, Leica",
+    "Front camera: 50MP",
+    "6,000mAh · 90W wired · 50W wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-25T06:43:16+04:00"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max-techwoven-case-magsafe",
+   "name": "Apple iPhone 17 Pro Max TechWoven Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max-techwoven-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-air-case-magsafe",
+   "name": "Apple iPhone Air Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-air-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-ultra-clear-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Ultra Clear Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-ultra-clear-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "google-pixel-9-pro",
+   "name": "Google Pixel 9 Pro 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-9-pro/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 9 Pro 5G",
+   "image": "images/noorix/2026-12-25-google-pixel-9-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-25-google-pixel-9-pro.png",
+   "image_sha256": "5539c3612650d6fc042da07b7bca3824ab56644cf1cd2de6dbb8314cdbe0ea98",
+   "image_bytes": 364112,
+   "product_photo": "assets/noorix-products/google-pixel-9-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-9-pro.webp",
+   "prices": [
+    {
+     "variant": "16GB / 128GB",
+     "aed": 2499
+    },
+    {
+     "variant": "16GB / 256GB",
+     "aed": 2949
+    },
+    {
+     "variant": "16GB / 512GB",
+     "aed": 3429
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "128GB",
+     "price": 2499
+    },
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 2949
+    },
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 3429
+    }
+   ],
+   "colours": [
+    "Obsidian",
+    "Porcelain",
+    "Hazel",
+    "Rose Quartz"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 9 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch Super Actua OLED, 1–120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G4 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP wide · 48MP ultrawide · 48MP 5x telephoto"
+    },
+    {
+     "label": "Front camera",
+     "value": "42MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,700mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM"
+    },
+    {
+     "label": "Colours",
+     "value": "Obsidian, Porcelain, Hazel, Rose Quartz"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 128GB · 16GB RAM / 256GB · 16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.3-inch Super Actua OLED, 1–120Hz",
+    "Google Tensor G4 · Titan M2 security chip",
+    "Memory: 16GB RAM",
+    "50MP wide · 48MP ultrawide · 48MP 5x telephoto",
+    "Front camera: 42MP"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-25T06:43:19+04:00"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max-clear-case-magsafe",
+   "name": "Apple iPhone 17 Pro Max Clear Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max-clear-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17e-silicone-case-magsafe",
+   "name": "Apple iPhone 17e Silicone Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17e-silicone-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "not in stock (LimitedAvailability)"
+  },
+  {
+   "slug": "google-pixel-9-pro-fold",
+   "name": "Google Pixel 9 Pro Fold 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-9-pro-fold/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "product photo too small on card (230x530)"
+  },
+  {
+   "slug": "google-pixel-8-pro",
+   "name": "Google Pixel 8 Pro 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-8-pro/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 8 Pro 5G",
+   "image": "images/noorix/2026-12-25-google-pixel-8-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-25-google-pixel-8-pro.png",
+   "image_sha256": "efdc3de06b0c195e8172f3b2c3df40cd764abe5d31c20569c1b4be92bb195216",
+   "image_bytes": 440024,
+   "product_photo": "assets/noorix-products/google-pixel-8-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-8-pro.webp",
+   "prices": [
+    {
+     "variant": "12GB / 128GB",
+     "aed": 1699
+    },
+    {
+     "variant": "12GB / 256GB",
+     "aed": 2199
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 2449
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "128GB",
+     "price": 1699
+    },
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 2199
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 2449
+    }
+   ],
+   "colours": [
+    "Obsidian",
+    "Porcelain",
+    "Bay",
+    "Mint"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 8 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch Super Actua LTPO OLED, 1–120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G3 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "12GB LPDDR5X RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP wide · 48MP ultrawide · 48MP 5x telephoto"
+    },
+    {
+     "label": "Battery",
+     "value": "5,050mAh (typical) · fast charging with a 30W USB-C PPS charger · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM"
+    },
+    {
+     "label": "Colours",
+     "value": "Obsidian, Porcelain, Bay, Mint"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 128GB · 12GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch Super Actua LTPO OLED, 1–120Hz",
+    "Google Tensor G3 · Titan M2 security chip",
+    "Memory: 12GB LPDDR5X RAM",
+    "50MP wide · 48MP ultrawide · 48MP 5x telephoto",
+    "5,050mAh (typical) · fast charging with a 30W USB-C PPS charger · wireless charging"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-25T06:43:23+04:00"
+  }
+ ],
+ "ready": [
+  "xiaomi-17-ultra",
+  "google-pixel-9-pro",
+  "google-pixel-8-pro"
+ ]
+}
