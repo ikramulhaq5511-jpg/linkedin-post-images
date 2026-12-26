@@ -1,0 +1,509 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T06:40:05+04:00",
+ "rotation_slot": 6,
+ "candidates": [
+  {
+   "slug": "oneplus-12",
+   "name": "OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-12/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "text does not fit: 'OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery'"
+  },
+  {
+   "slug": "google-pixel-11-pro-fold",
+   "name": "Google Pixel 11 Pro Fold 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-11-pro-fold/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "product photo too small on card (245x530)"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-carbon-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Carbon Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-carbon-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-macbook-air-m5",
+   "name": "Apple MacBook Air M5 (13-inch & 15-inch, 2026)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-air-m5/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max-techwoven-case-magsafe",
+   "name": "Apple iPhone 17 Pro Max TechWoven Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max-techwoven-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max",
+   "name": "Apple iPhone 17 Pro Max",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "text outside its area: 'spec' (733, 923, 1083, 951) not in (685, 390, 1140, 950)"
+  },
+  {
+   "slug": "apple-iphone-air",
+   "name": "Apple iPhone Air",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-air/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Apple iPhone Air",
+   "image": "images/noorix/2026-12-26-apple-iphone-air.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-26-apple-iphone-air.png",
+   "image_sha256": "85e4192396a6ffa00277d1f744306dcbb863f104f88c1871ad23ef58e7194fbc",
+   "image_bytes": 331923,
+   "product_photo": "assets/noorix-products/apple-iphone-air.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-air.webp",
+   "prices": [
+    {
+     "variant": "256GB",
+     "aed": 3499
+    },
+    {
+     "variant": "512GB",
+     "aed": 5549
+    },
+    {
+     "variant": "1TB",
+     "aed": 7249
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "256GB",
+     "price": 3499
+    },
+    {
+     "storage": "512GB",
+     "price": 5549
+    },
+    {
+     "storage": "1TB",
+     "price": 7249
+    }
+   ],
+   "colours": [
+    "Sky Blue",
+    "Light Gold",
+    "Cloud White",
+    "Space Black"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone Air"
+    },
+    {
+     "label": "Display",
+     "value": "6.5-inch Super Retina XDR, ProMotion 120Hz"
+    },
+    {
+     "label": "Chip",
+     "value": "A19 Pro"
+    },
+    {
+     "label": "Rear camera",
+     "value": "48MP Fusion"
+    },
+    {
+     "label": "Front camera",
+     "value": "18MP Center Stage"
+    },
+    {
+     "label": "Build",
+     "value": "Titanium frame, 5.64 mm thin"
+    },
+    {
+     "label": "Colours",
+     "value": "Sky Blue, Light Gold, Cloud White, Space Black"
+    },
+    {
+     "label": "Configurations",
+     "value": "256GB · 512GB · 1TB"
+    }
+   ],
+   "card_specs": [
+    "6.5-inch Super Retina XDR, ProMotion 120Hz",
+    "Chip: A19 Pro",
+    "Rear camera: 48MP Fusion",
+    "Front camera: 18MP Center Stage",
+    "Titanium frame, 5.64 mm thin"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-26T06:39:52+04:00"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-ultra-silicone-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Ultra Silicone Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-ultra-silicone-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-macbook-neo",
+   "name": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-neo/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-silicone-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Silicone Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-silicone-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-10r",
+   "name": "OnePlus 10R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10r/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "specs do not fit"
+  },
+  {
+   "slug": "google-pixel-11-pro-xl",
+   "name": "Google Pixel 11 Pro XL 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-11-pro-xl/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "text outside its area: 'spec' (733, 925, 1127, 952) not in (685, 390, 1140, 950)"
+  },
+  {
+   "slug": "samsung-galaxy-s26-ultra-carbon-magnet-case",
+   "name": "Samsung Galaxy S26 Ultra Carbon Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-s26-ultra-carbon-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "google-pixel-9-pro-fold",
+   "name": "Google Pixel 9 Pro Fold 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-9-pro-fold/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "product photo too small on card (230x530)"
+  },
+  {
+   "slug": "google-pixel-11-pro",
+   "name": "Google Pixel 11 Pro 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-11-pro/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "text outside its area: 'spec' (733, 923, 1110, 951) not in (685, 390, 1140, 950)"
+  },
+  {
+   "slug": "apple-iphone-16-clear-case-magsafe",
+   "name": "Apple iPhone 16 Clear Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-16-clear-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-s26-slim-magnet-case",
+   "name": "Samsung Galaxy S26 Slim Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-s26-slim-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-air-case-magsafe",
+   "name": "Apple iPhone Air Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-air-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-15",
+   "name": "Apple iPhone 15",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-15/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Apple iPhone 15",
+   "image": "images/noorix/2026-12-26-apple-iphone-15.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-26-apple-iphone-15.png",
+   "image_sha256": "195491b91e5274baa59f69af5d3ff7a82cc971037bd08e57b1b5a8ca9c8b79b0",
+   "image_bytes": 422573,
+   "product_photo": "assets/noorix-products/apple-iphone-15.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-iphone-15.webp",
+   "prices": [
+    {
+     "variant": "128GB",
+     "aed": 2949
+    }
+   ],
+   "all_variants": [
+    {
+     "storage": "128GB",
+     "price": 2949
+    }
+   ],
+   "colours": [
+    "Black",
+    "Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "iPhone 15"
+    },
+    {
+     "label": "Display",
+     "value": "6.1-inch Super Retina XDR OLED, Dynamic Island"
+    },
+    {
+     "label": "Chip",
+     "value": "A16 Bionic"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "48MP Main · 12MP Ultra Wide"
+    },
+    {
+     "label": "Port",
+     "value": "USB-C"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "128GB"
+    }
+   ],
+   "card_specs": [
+    "6.1-inch Super Retina XDR OLED, Dynamic Island",
+    "Chip: A16 Bionic",
+    "48MP Main · 12MP Ultra Wide",
+    "Port: USB-C"
+   ],
+   "subtitle": "iPhone 15 brings Dynamic Island, a 48MP main camera, USB-C and a colour-infused glass back",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-26T06:40:03+04:00"
+  },
+  {
+   "slug": "apple-iphone-17e-silicone-case-magsafe",
+   "name": "Apple iPhone 17e Silicone Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17e-silicone-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "not in stock (LimitedAvailability)"
+  },
+  {
+   "slug": "google-pixel-10-pro",
+   "name": "Google Pixel 10 Pro 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-10-pro/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Google Pixel 10 Pro 5G",
+   "image": "images/noorix/2026-12-26-google-pixel-10-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-26-google-pixel-10-pro.png",
+   "image_sha256": "8e08c591b8c8600f190dadb831b72cfeebd120ce69f21395de4a8b0e67af0406",
+   "image_bytes": 336553,
+   "product_photo": "assets/noorix-products/google-pixel-10-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/google-pixel-10-pro.webp",
+   "prices": [
+    {
+     "variant": "16GB / 128GB",
+     "aed": 2679
+    },
+    {
+     "variant": "16GB / 512GB",
+     "aed": 3999
+    },
+    {
+     "variant": "16GB / 1TB",
+     "aed": 4599
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "128GB",
+     "price": 2679
+    },
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 3329
+    },
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 3999
+    },
+    {
+     "ram": "16GB",
+     "storage": "1TB",
+     "price": 4599
+    }
+   ],
+   "colours": [
+    "Moonstone",
+    "Jade",
+    "Porcelain",
+    "Obsidian"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Google Pixel"
+    },
+    {
+     "label": "Model",
+     "value": "Pixel 10 Pro"
+    },
+    {
+     "label": "Display",
+     "value": "6.3-inch Super Actua OLED, 1–120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Google Tensor G5 · Titan M2 security chip"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP wide · 48MP ultrawide · 48MP 5x telephoto"
+    },
+    {
+     "label": "Battery",
+     "value": "4,870mAh (typical) · fast charging · wireless charging"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM: nano SIM + eSIM (international version; US models are eSIM-only)"
+    },
+    {
+     "label": "Colours",
+     "value": "Moonstone, Jade, Porcelain, Obsidian"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 128GB · 16GB RAM / 256GB · 16GB RAM / 512GB · 16GB RAM / 1TB"
+    }
+   ],
+   "card_specs": [
+    "6.3-inch Super Actua OLED, 1–120Hz",
+    "Google Tensor G5 · Titan M2 security chip",
+    "Memory: 16GB RAM",
+    "50MP wide · 48MP ultrawide · 48MP 5x telephoto",
+    "4,870mAh (typical) · fast charging · wireless charging"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": false,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-26T06:40:05+04:00"
+  }
+ ],
+ "ready": [
+  "apple-iphone-air",
+  "apple-iphone-15",
+  "google-pixel-10-pro"
+ ]
+}
