@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T06:45:53+04:00",
+ "rotation_slot": 1,
+ "candidates": [
+  {
+   "slug": "apple-iphone-16-clear-case-magsafe",
+   "name": "Apple iPhone 16 Clear Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-16-clear-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17e-silicone-case-magsafe",
+   "name": "Apple iPhone 17e Silicone Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17e-silicone-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "not in stock (LimitedAvailability)"
+  },
+  {
+   "slug": "apple-iphone-17-clear-case-magsafe",
+   "name": "Apple iPhone 17 Clear Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-clear-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17-pro-silicone-case-magsafe",
+   "name": "Apple iPhone 17 Pro Silicone Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-silicone-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max-techwoven-case-magsafe",
+   "name": "Apple iPhone 17 Pro Max TechWoven Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max-techwoven-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-macbook-neo",
+   "name": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-neo/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "apple-iphone-duo",
+   "name": "Apple iPhone Duo",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-duo/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "not in stock (PreOrder)"
+  },
+  {
+   "slug": "apple-macbook-pro-14-m5",
+   "name": "Apple MacBook Pro 14-inch M5 (2025)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-pro-14-m5/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "apple-macbook-air-m5",
+   "name": "Apple MacBook Air M5 (13-inch & 15-inch, 2026)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-air-m5/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "apple-iphone-air-case-magsafe",
+   "name": "Apple iPhone Air Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-air-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max-clear-case-magsafe",
+   "name": "Apple iPhone 17 Pro Max Clear Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max-clear-case-magsafe/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max",
+   "name": "Apple iPhone 17 Pro Max",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max/",
+   "kicker": "iPhone at NOORIX",
+   "status": "skipped",
+   "reason": "text outside its area: 'spec' (733, 923, 1083, 951) not in (685, 390, 1140, 950)"
+  },
+  {
+   "slug": "apple-watch-series-12",
+   "name": "Apple Watch Series 12 (GPS)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-series-12/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch9",
+   "name": "Samsung Galaxy Watch9",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch9/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-ultra-4",
+   "name": "Apple Watch Ultra 4 (GPS + Cellular)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-ultra-4/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-watch-4",
+   "name": "OnePlus Watch 4",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-4/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch-ultra-2",
+   "name": "Samsung Galaxy Watch Ultra 2",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch-ultra-2/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-watch-lite",
+   "name": "OnePlus Watch Lite",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-lite/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-se-3",
+   "name": "Apple Watch SE 3 (GPS)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-se-3/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-nord-6",
+   "name": "OnePlus Nord 6 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-nord-6/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus Nord 6 5G",
+   "image": "images/noorix/2026-12-28-oneplus-nord-6.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-28-oneplus-nord-6.png",
+   "image_sha256": "2b38276be9133323588239c00d471fa69cd96c6a81174c92bfeec3ecfde35320",
+   "image_bytes": 358803,
+   "product_photo": "assets/noorix-products/oneplus-nord-6.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-nord-6.png",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1699
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 1999
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1699
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 1999
+    }
+   ],
+   "colours": [
+    "Pitch Black",
+    "Fresh Mint",
+    "Quick Silver"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus Nord 6"
+    },
+    {
+     "label": "Display",
+     "value": "6.78-inch 1.5K AMOLED, up to 165Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8s Gen 4"
+    },
+    {
+     "label": "Rear camera",
+     "value": "50MP Sony LYTIA with dual-axis OIS"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "9,000mAh"
+    },
+    {
+     "label": "Colours",
+     "value": "Pitch Black, Fresh Mint, Quick Silver"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.78-inch 1.5K AMOLED, up to 165Hz",
+    "Processor: Snapdragon 8s Gen 4",
+    "50MP Sony LYTIA with dual-axis OIS",
+    "Front camera: 32MP",
+    "Battery: 9,000mAh"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-28T06:45:49+04:00"
+  },
+  {
+   "slug": "oneplus-12",
+   "name": "OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-12/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "skipped",
+   "reason": "text does not fit: 'OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery'"
+  },
+  {
+   "slug": "oneplus-10t",
+   "name": "OnePlus 10T 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10t/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 10T 5G",
+   "image": "images/noorix/2026-12-28-oneplus-10t.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-28-oneplus-10t.png",
+   "image_sha256": "c7614c7f5530cb535ca910da43cd707a072e8c9efd64ff5f66e05a9d5c250f12",
+   "image_bytes": 453704,
+   "product_photo": "assets/noorix-products/oneplus-10t.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-10t.png",
+   "prices": [
+    {
+     "variant": "16GB / 256GB",
+     "aed": 1050
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 1050
+    }
+   ],
+   "colours": [
+    "Moonstone Black",
+    "Jade Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 10T"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch FHD+ AMOLED, up to 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8+ Gen 1"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main (Sony IMX766, OIS) · 8MP ultra-wide · 2MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "4,800mAh · 150W SUPERVOOC (125W on 110V)"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 256GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 12.1 (Android 12)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Moonstone Black, Jade Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch FHD+ AMOLED, up to 120Hz",
+    "Qualcomm Snapdragon 8+ Gen 1",
+    "50MP main (Sony IMX766, OIS) · 8MP ultra-wide · 2MP macro",
+    "Front camera: 16MP",
+    "4,800mAh · 150W SUPERVOOC (125W on 110V)"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-28T06:45:51+04:00"
+  },
+  {
+   "slug": "oneplus-nord-ce6",
+   "name": "OnePlus Nord CE6 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-nord-ce6/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus Nord CE6 5G",
+   "image": "images/noorix/2026-12-28-oneplus-nord-ce6.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-28-oneplus-nord-ce6.png",
+   "image_sha256": "810c7f7f5bdf014501ff2f71a25d092d18bc103838c7f1d51649467a07c6693f",
+   "image_bytes": 298325,
+   "product_photo": "assets/noorix-products/oneplus-nord-ce6.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-nord-ce6.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1299
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1299
+    }
+   ],
+   "colours": [
+    "Pitch Black",
+    "Fresh Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus Nord CE6"
+    },
+    {
+     "label": "Display",
+     "value": "6.78-inch 1.5K AMOLED, 144Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 7s Gen 4"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main · 2MP"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "7,500mAh · 80W"
+    },
+    {
+     "label": "OS",
+     "value": "OxygenOS 16 (Android 16)"
+    },
+    {
+     "label": "Colours",
+     "value": "Pitch Black, Fresh Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.78-inch 1.5K AMOLED, 144Hz",
+    "Processor: Snapdragon 7s Gen 4",
+    "Rear cameras: 50MP main · 2MP",
+    "Front camera: 32MP",
+    "Battery: 7,500mAh · 80W"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-28T06:45:52+04:00"
+  }
+ ],
+ "ready": [
+  "oneplus-nord-6",
+  "oneplus-10t",
+  "oneplus-nord-ce6"
+ ]
+}
