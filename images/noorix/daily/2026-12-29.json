@@ -1,0 +1,499 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T07:56:32+04:00",
+ "rotation_slot": 2,
+ "candidates": [
+  {
+   "slug": "apple-watch-series-12",
+   "name": "Apple Watch Series 12 (GPS)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-series-12/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-watch-4",
+   "name": "OnePlus Watch 4",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-4/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch9",
+   "name": "Samsung Galaxy Watch9",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch9/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-se-3",
+   "name": "Apple Watch SE 3 (GPS)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-se-3/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-watch-ultra-2",
+   "name": "Samsung Galaxy Watch Ultra 2",
+   "brand": "Samsung",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/samsung-galaxy-watch-ultra-2/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-watch-lite",
+   "name": "OnePlus Watch Lite",
+   "brand": "OnePlus",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/oneplus-watch-lite/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-ultra-4",
+   "name": "Apple Watch Ultra 4 (GPS + Cellular)",
+   "brand": "Apple",
+   "category": "Watches",
+   "url": "https://noorixae.com/product/apple-watch-ultra-4/",
+   "kicker": "Smartwatch pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-11r",
+   "name": "OnePlus 11R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-11r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "ready",
+   "title": "OnePlus 11R 5G",
+   "image": "images/noorix/2026-12-29-oneplus-11r.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-29-oneplus-11r.png",
+   "image_sha256": "5f78320ada976dc7203bb8c0c0388333295bd97e9cf81811f0f5c8725e60bd93",
+   "image_bytes": 426152,
+   "product_photo": "assets/noorix-products/oneplus-11r.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-11r.png",
+   "prices": [
+    {
+     "variant": "16GB / 256GB",
+     "aed": 1050
+    },
+    {
+     "variant": "16GB / 512GB",
+     "aed": 1150
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 1050
+    },
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 1150
+    }
+   ],
+   "colours": [
+    "Sonic Black",
+    "Galactic Silver"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 11R"
+    },
+    {
+     "label": "Display",
+     "value": "6.74-inch 1.5K (2772 × 1240) AMOLED, up to 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8+ Gen 1"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main (Sony IMX890, OIS) · 8MP ultra-wide · 2MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 100W SUPERVOOC"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 256GB or 512GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Version",
+     "value": "Supplied as Dual SIM Global Version (supplier description); 11R officially released in India; 16GB/512GB matches the China OnePlus Ace 2"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 13 (Android 13)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Sonic Black, Galactic Silver"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 256GB · 16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.74-inch 1.5K (2772 × 1240) AMOLED, up to 120Hz",
+    "Qualcomm Snapdragon 8+ Gen 1",
+    "50MP main (Sony IMX890, OIS) · 8MP ultra-wide · 2MP macro",
+    "Front camera: 16MP",
+    "5,000mAh · 100W SUPERVOOC"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-29T07:56:14+04:00"
+  },
+  {
+   "slug": "oneplus-10r",
+   "name": "OnePlus 10R 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-10r/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "skipped",
+   "reason": "specs do not fit"
+  },
+  {
+   "slug": "oneplus-12",
+   "name": "OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-12/",
+   "kicker": "OnePlus at NOORIX",
+   "status": "skipped",
+   "reason": "text does not fit: 'OnePlus 12 5G – Snapdragon 8 Gen 3, 6.82-inch 2K 120Hz AMOLED Display, Hasselblad Camera, 5400mAh Battery'"
+  },
+  {
+   "slug": "apple-airpods-5-wireless-charging-case",
+   "name": "Apple AirPods 5 with Wireless Charging Case",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5-wireless-charging-case/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-65w-power-adapter-trio",
+   "name": "Samsung 65W Power Adapter Trio",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-65w-power-adapter-trio/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-buds4",
+   "name": "Samsung Galaxy Buds4",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-galaxy-buds4/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "momax-magnetic-wireless-car-charger-mount",
+   "name": "Momax Magnetic Wireless Car Charger Mount",
+   "brand": "Momax",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/momax-magnetic-wireless-car-charger-mount/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-20w-usb-c-power-adapter",
+   "name": "Apple 20W USB-C Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-20w-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-240w-usb-c-charge-cable-2m",
+   "name": "Apple 240W USB-C Charge Cable (2 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-240w-usb-c-charge-cable-2m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-35w-dual-usb-c-power-adapter",
+   "name": "Apple 35W Dual USB-C Port Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-35w-dual-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-magnet-wireless-charger",
+   "name": "Samsung Magnet Wireless Charger (EP-P2900)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-magnet-wireless-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "name": "Apple AirPods 4 with Active Noise Cancellation",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-4-anc/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-buds-pro-3",
+   "name": "OnePlus Buds Pro 3",
+   "brand": "OnePlus",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/oneplus-buds-pro-3/",
+   "kicker": "Accessory pick",
+   "status": "ready",
+   "title": "OnePlus Buds Pro 3",
+   "image": "images/noorix/2026-12-29-oneplus-buds-pro-3.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-29-oneplus-buds-pro-3.png",
+   "image_sha256": "bb6eeb23e4cf2c51e98e3e3e267785bda7958c20b0f0e29abd929ef5cb0f3b4e",
+   "image_bytes": 308776,
+   "product_photo": "assets/noorix-products/oneplus-buds-pro-3.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-buds-pro-3.webp",
+   "prices": [
+    {
+     "variant": "Standard",
+     "aed": 399
+    }
+   ],
+   "all_variants": [
+    {
+     "price": 399
+    }
+   ],
+   "colours": [
+    "Midnight Opus",
+    "Lunar Radiance"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus Buds Pro 3"
+    },
+    {
+     "label": "Type",
+     "value": "In-ear true wireless"
+    },
+    {
+     "label": "Noise control",
+     "value": "Adaptive ANC up to 50dB"
+    },
+    {
+     "label": "Bluetooth",
+     "value": "5.4, dual connection"
+    },
+    {
+     "label": "Water resistance",
+     "value": "IP55"
+    },
+    {
+     "label": "Colours",
+     "value": "Midnight Opus, Lunar Radiance"
+    },
+    {
+     "label": "Configurations",
+     "value": "Standard"
+    }
+   ],
+   "card_specs": [
+    "Type: In-ear true wireless",
+    "Noise control: Adaptive ANC up to 50dB",
+    "Bluetooth: 5.4, dual connection",
+    "Water resistance: IP55"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-29T07:56:24+04:00"
+  },
+  {
+   "slug": "apple-iphone-air-magsafe-battery",
+   "name": "Apple iPhone Air MagSafe Battery",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-iphone-air-magsafe-battery/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-supervooc-120w-power-adapter",
+   "name": "OnePlus SUPERVOOC 120W Power Adapter",
+   "brand": "OnePlus",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/oneplus-supervooc-120w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-boostcharge-26000mah-power-bank",
+   "name": "Belkin BoostCharge 26,000mAh Power Bank",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-boostcharge-26000mah-power-bank/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-25w-power-adapter",
+   "name": "Samsung 25W Travel Adapter (without cable)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-25w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-45w-power-adapter-with-cable",
+   "name": "Samsung 45W Travel Adapter with USB-C Cable",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-45w-power-adapter-with-cable/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-qi2-3-in-1-foldable-charger",
+   "name": "Belkin Qi2 3-in-1 Magnetic Foldable Charger",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-qi2-3-in-1-foldable-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-magsafe-charger-1m",
+   "name": "Apple MagSafe Charger (1 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-magsafe-charger-1m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-40w-dynamic-power-adapter",
+   "name": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-40w-dynamic-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-5",
+   "name": "Apple AirPods 5",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-wireless-car-charger",
+   "name": "Samsung Wireless Car Charger",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-wireless-car-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  }
+ ],
+ "ready": [
+  "oneplus-11r",
+  "oneplus-buds-pro-3"
+ ]
+}
