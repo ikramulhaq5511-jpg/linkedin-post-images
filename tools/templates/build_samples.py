@@ -30,9 +30,9 @@ def page_html(pages_html, extra_css=""):
 # ---------------- MONDAY: interview Q&A card ----------------
 qa = [
     ("How do the three statements connect?",
-     "Net profit feeds retained earnings and starts the cash flow statement. Closing cash ties to the balance sheet."),
-    ("Depreciation +AED&nbsp;10,000 at 9% tax: what changes?",
-     "Net profit &minus;9,100. Operating cash +900, the tax saved. Assets and equity both &minus;9,100."),
+     "Net profit moves into retained earnings and, under the indirect method, starts operating cash flow. Closing cash ties to the balance sheet."),
+    ("Depreciation +AED&nbsp;10,000, fully deductible, 9% marginal tax rate: what changes?",
+     "Net profit &minus;9,100. Operating cash +900 (indirect method), the tax saved. Assets and equity both &minus;9,100."),
     ("Can a profitable company run out of cash?",
      "Yes. Slow collections, stock build-up, capex and loan repayments all use cash."),
     ("Where does an accrued expense appear?",
@@ -46,7 +46,7 @@ mon_css = f"""
 .mon .h1{{color:#fff;font-size:72px;margin-top:22px}}
 .mon .sub{{color:#C9D4E5;font-size:27px;margin-top:14px}}
 .card{{position:absolute;left:60px;right:60px;top:478px;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(5,15,35,.18);padding:8px 40px}}
-.qa{{display:flex;gap:22px;padding:18px 0;border-bottom:1.5px solid #E6EBF2}}
+.qa{{display:flex;gap:22px;padding:15px 0;border-bottom:1.5px solid #E6EBF2}}
 .qa:last-child{{border-bottom:none}}
 .num{{flex:0 0 52px;height:52px;border-radius:14px;background:{NAVY};color:{GOLD};font-family:Montserrat;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center;margin-top:2px}}
 .q{{font-weight:700;font-size:28px;color:{NAVY};line-height:1.25}}
@@ -88,6 +88,10 @@ table.je th{{background:{NAVY};color:#fff;text-align:left;padding:20px 26px;font
 table.je td{{padding:28px 28px;border-bottom:1.5px solid #E6EBF2;color:{NAVY}}}
 table.je td.n{{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}}
 table.je td.cr{{padding-left:64px}}
+.conds{{margin-top:34px;background:#fff;border-radius:24px;box-shadow:0 18px 40px rgba(5,15,35,.14);padding:12px 36px}}
+.ch{{font-family:Montserrat;font-weight:800;color:{NAVY};font-size:25px;margin-bottom:8px}}
+.vc{{display:flex;gap:18px;align-items:flex-start;font-size:29px;color:{NAVY};line-height:1.35;padding:16px 0;border-bottom:1.5px solid #E6EBF2}} .vc:last-of-type{{border-bottom:none}} .vc svg{{flex:0 0 34px;margin-top:3px}}
+.cf{{margin-top:28px;font-size:28px;color:#fff;background:{NAVY};border-radius:20px;padding:24px 30px;line-height:1.4}} .cf b{{color:{GOLD}}}
 .note{{margin-top:36px;background:{NAVY};color:#fff;border-radius:20px;padding:28px 32px;font-size:29px;line-height:1.4}}
 .note b{{color:{GOLD}}}
 .ans{{margin-top:36px;display:grid;grid-template-columns:1fr auto;row-gap:0;background:#fff;border-radius:22px;box-shadow:0 18px 40px rgba(5,15,35,.14);padding:14px 36px;font-size:32px;color:{NAVY}}}
@@ -100,7 +104,7 @@ table.je td.cr{{padding-left:64px}}
 """
 I = lambda n: icon(n, GOLD, 32)
 tx = [
-    ("laptop", "Laptop on credit, 1 Dec", "AED&nbsp;6,000 plus 5% VAT. Input VAT is recoverable."),
+    ("laptop", "Laptop on credit, 1 Dec", "AED&nbsp;6,000 plus 5% VAT. Available for use from 1 Dec."),
     ("shield-check", "Insurance paid upfront, 1 Dec", "12-month policy, AED&nbsp;12,000. Ignore VAT for this item."),
     ("file-text", "Consultancy done in December", "Estimated AED&nbsp;8,000 before VAT. No invoice received yet."),
     ("calculator", "Depreciation on the laptop", "Straight-line over 3 years, no residual value."),
@@ -114,7 +118,7 @@ def je(rows):
         out += f"<tr><td class='{cls}'>{acc}</td><td class='n'>{dr}</td><td class='n'>{cr}</td></tr>"
     return out + "</table>"
 
-TOTAL = 7
+TOTAL = 8
 def lp(n, kicker, title, sub, inner, nxt='Swipe for the next entry &rarr;'):
     return f"""<div class="page lightp">{brand(False)}<div class="pg" style="color:{NAVY}">{n}/{TOTAL}</div>
 <div class="body"><span class="kicker">{kicker}</span><div class="h1 lh">{title}</div><div class="lsub">{sub}</div>{inner}</div>
@@ -125,22 +129,30 @@ pages.append(f"""<div class="page dark cover">{brand(True)}<div class="pg" style
 <div class="body" style="top:290px"><span class="kicker">TRY IT YOURSELF</span>
 <div class="h1">Month-end <span class="gold">journal entry</span> challenge</div>
 <div class="sub">Four December transactions for a UAE company.<br>Post the entries, then find December&rsquo;s total P&amp;L expense.</div>
-<div class="qbox">Amounts in AED. The answer is on page 7.</div></div>
+<div class="qbox">Amounts in AED. The answer is on page 8.</div></div>
 <div class="swipe">Swipe to start {icon('arrow-right', GOLD, 34, 2.8)}</div></div>""")
 pages.append(lp(2, "THE TRANSACTIONS", "What happened in December", "Write your entries before you swipe.", f"<div class='tx'>{tx_rows}</div>", nxt='Swipe for the answers &rarr;'))
 pages.append(lp(3, "ENTRY 1", "Laptop bought on credit", "VAT you can recover is not part of the asset&rsquo;s cost.",
     je([("Equipment (laptop)", "6,000", ""), ("VAT recoverable", "300", ""), ("Accounts payable", "", "6,300")]) +
-    f"<div class='note'><b>Why:</b> recoverable input VAT sits on the balance sheet until it is claimed in the VAT return.</div>"))
-pages.append(lp(4, "ENTRY 2", "Insurance paid for 12 months", "Pay once, expense one month at a time.",
+    f"<div class='note'><b>Why:</b> recoverable input VAT is an asset until it is claimed in the VAT return. Next page: when it can be recovered.</div>"))
+C = lambda t: f"<div class='vc'>{icon('check', GREEN, 34, 3)}<span>{t}</span></div>"
+pages.append(lp(4, "UAE VAT", "When input VAT can be recovered", "All of these conditions must be met.",
+    "<div class='conds'>" + C("The buyer is VAT-registered and uses the laptop to make taxable supplies") +
+    C("The cost is not blocked under Article 53 of the VAT Executive Regulations") +
+    C("A valid tax invoice is held (an e-invoice where e-invoicing applies)") +
+    C("The supplier is paid, or will be within 6 months after the agreed payment date") +
+    C("Supplier and supply checks under FTA Decision 13/2026 are done (they may be skipped below AED&nbsp;10,000)") +
+    "</div><div class='cf'><b>Timing:</b> claim it in the first VAT return period in which all the conditions are met.</div>"))
+pages.append(lp(5, "ENTRY 2", "Insurance paid for 12 months", "Pay once, expense one month at a time.",
     je([("Prepaid insurance", "12,000", ""), ("Bank", "", "12,000"), ("Insurance expense (Dec)", "1,000", ""), ("Prepaid insurance", "", "1,000")]) +
     f"<div class='note'><b>31 Dec:</b> AED&nbsp;11,000 stays as a prepayment, covering January to November.</div>"))
-pages.append(lp(5, "ENTRY 3", "Work done, no invoice yet", "The expense belongs to the month the service was received.",
+pages.append(lp(6, "ENTRY 3", "Work done, no invoice yet", "The expense belongs to the month the service was received.",
     je([("Consultancy expense", "8,000", ""), ("Accrued expenses", "", "8,000")]) +
-    f"<div class='note'><b>VAT:</b> input VAT is recovered once the tax invoice is received, so the accrual excludes VAT.</div>"))
-pages.append(lp(6, "ENTRY 4", "One month of depreciation", "AED&nbsp;6,000 &divide; 36 months = AED&nbsp;166.67",
+    f"<div class='note'><b>VAT:</b> with no tax invoice yet, the recovery conditions are not met, so the accrual excludes VAT.</div>"))
+pages.append(lp(7, "ENTRY 4", "One month of depreciation", "Available for use from 1 Dec: AED&nbsp;6,000 &divide; 36 = AED&nbsp;166.67",
     je([("Depreciation expense", "166.67", ""), ("Accumulated depreciation", "", "166.67")]) +
     f"<div class='note'><b>31 Dec:</b> the laptop&rsquo;s carrying amount is AED&nbsp;5,833.33.</div>"))
-pages.append(lp(7, "THE ANSWER", "December P&amp;L expense", "Only the parts that belong to December.",
+pages.append(lp(8, "THE ANSWER", "December P&amp;L expense", "Only the parts that belong to December.",
     f"""<div class='ans'><div>Insurance (1 of 12 months)</div><div class='v'>1,000.00</div><div>Consultancy accrual</div><div class='v'>8,000.00</div>
 <div>Depreciation</div><div class='v'>166.67</div><div class='tot'>Total</div><div class='tot v'>AED&nbsp;9,166.67</div></div>
 <div class='mist'><div class='mi'>{icon('triangle-alert', GOLD_D, 30)}<span>Expensing the full AED&nbsp;12,000 premium in December</span></div>
