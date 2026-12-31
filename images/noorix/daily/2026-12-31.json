@@ -1,0 +1,557 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T06:44:11+04:00",
+ "rotation_slot": 4,
+ "candidates": [
+  {
+   "slug": "apple-airpods-pro-3",
+   "name": "Apple AirPods Pro 3",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-pro-3/",
+   "kicker": "Accessory pick",
+   "status": "ready",
+   "title": "Apple AirPods Pro 3",
+   "image": "images/noorix/2026-12-31-apple-airpods-pro-3.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-31-apple-airpods-pro-3.png",
+   "image_sha256": "7323e97e2eecef9890137b2556cd13b2977f8c7c77500a018dd743e612fca763",
+   "image_bytes": 223385,
+   "product_photo": "assets/noorix-products/apple-airpods-pro-3.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/apple-airpods-pro-3.webp",
+   "prices": [
+    {
+     "variant": "Standard",
+     "aed": 949
+    }
+   ],
+   "all_variants": [
+    {
+     "price": 949
+    }
+   ],
+   "colours": [
+    "White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Apple"
+    },
+    {
+     "label": "Model",
+     "value": "AirPods Pro 3"
+    },
+    {
+     "label": "Type",
+     "value": "In-ear true wireless"
+    },
+    {
+     "label": "Noise control",
+     "value": "Active Noise Cancellation, Transparency, Adaptive Audio"
+    },
+    {
+     "label": "Health",
+     "value": "Heart-rate sensing"
+    },
+    {
+     "label": "Case",
+     "value": "USB-C charging case"
+    },
+    {
+     "label": "Colours",
+     "value": "White"
+    },
+    {
+     "label": "Configurations",
+     "value": "Standard"
+    }
+   ],
+   "card_specs": [
+    "Type: In-ear true wireless",
+    "Active Noise Cancellation, Transparency, Adaptive Audio",
+    "Health: Heart-rate sensing",
+    "Case: USB-C charging case"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-31T06:43:51+04:00"
+  },
+  {
+   "slug": "apple-35w-dual-usb-c-power-adapter",
+   "name": "Apple 35W Dual USB-C Port Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-35w-dual-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-5",
+   "name": "Apple AirPods 5",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-65w-power-adapter-trio",
+   "name": "Samsung 65W Power Adapter Trio",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-65w-power-adapter-trio/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-qi2-3-in-1-foldable-charger",
+   "name": "Belkin Qi2 3-in-1 Magnetic Foldable Charger",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-qi2-3-in-1-foldable-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "momax-magnetic-wireless-car-charger-mount",
+   "name": "Momax Magnetic Wireless Car Charger Mount",
+   "brand": "Momax",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/momax-magnetic-wireless-car-charger-mount/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-boostcharge-26000mah-power-bank",
+   "name": "Belkin BoostCharge 26,000mAh Power Bank",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-boostcharge-26000mah-power-bank/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-25w-power-adapter",
+   "name": "Samsung 25W Travel Adapter (without cable)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-25w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-5-wireless-charging-case",
+   "name": "Apple AirPods 5 with Wireless Charging Case",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-5-wireless-charging-case/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-magnet-wireless-charger",
+   "name": "Samsung Magnet Wireless Charger (EP-P2900)",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-magnet-wireless-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-wireless-car-charger",
+   "name": "Samsung Wireless Car Charger",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-wireless-car-charger/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "oneplus-supervooc-120w-power-adapter",
+   "name": "OnePlus SUPERVOOC 120W Power Adapter",
+   "brand": "OnePlus",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/oneplus-supervooc-120w-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-wireless-charger-duo",
+   "name": "Samsung Super Fast Wireless Charger Duo",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-wireless-charger-duo/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-max-2",
+   "name": "Apple AirPods Max 2",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-max-2/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-4",
+   "name": "Apple AirPods 4",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-4/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-240w-usb-c-charge-cable-2m",
+   "name": "Apple 240W USB-C Charge Cable (2 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-240w-usb-c-charge-cable-2m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-iphone-air-magsafe-battery",
+   "name": "Apple iPhone Air MagSafe Battery",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-iphone-air-magsafe-battery/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-40w-dynamic-power-adapter",
+   "name": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-40w-dynamic-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "belkin-45w-wall-charger-cable",
+   "name": "Belkin 45W USB-C Wall Charger + Cable",
+   "brand": "Belkin",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/belkin-45w-wall-charger-cable/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-buds4",
+   "name": "Samsung Galaxy Buds4",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-galaxy-buds4/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-20w-usb-c-power-adapter",
+   "name": "Apple 20W USB-C Power Adapter",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-20w-usb-c-power-adapter/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-45w-power-adapter-with-cable",
+   "name": "Samsung 45W Travel Adapter with USB-C Cable",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-45w-power-adapter-with-cable/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "samsung-galaxy-buds4-pro",
+   "name": "Samsung Galaxy Buds4 Pro",
+   "brand": "Samsung",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/samsung-galaxy-buds4-pro/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-watch-magnetic-fast-charger-usb-c",
+   "name": "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-watch-magnetic-fast-charger-usb-c/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-magsafe-charger-1m",
+   "name": "Apple MagSafe Charger (1 m)",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-magsafe-charger-1m/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-airpods-4-anc",
+   "name": "Apple AirPods 4 with Active Noise Cancellation",
+   "brand": "Apple",
+   "category": "Accessories",
+   "url": "https://noorixae.com/product/apple-airpods-4-anc/",
+   "kicker": "Accessory pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "redmi-15r",
+   "name": "Xiaomi Redmi 15R 5G",
+   "brand": "Redmi",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/redmi-15r/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "Xiaomi Redmi 15R 5G",
+   "image": "images/noorix/2026-12-31-redmi-15r.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-31-redmi-15r.png",
+   "image_sha256": "3a267fb8d4f5e9aa32e139aeefe43f249a76341bb7a432112d0d962b2fdc1d8d",
+   "image_bytes": 512584,
+   "product_photo": "assets/noorix-products/redmi-15r.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/redmi-15r.png",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 410
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 410
+    }
+   ],
+   "colours": [
+    "Star Rock Black",
+    "Cloud Mist White",
+    "Lime Green",
+    "Twilight Purple"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Redmi"
+    },
+    {
+     "label": "Model",
+     "value": "Redmi 15R"
+    },
+    {
+     "label": "Display",
+     "value": "6.9-inch, up to 120Hz, 810 nits peak brightness"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Dimensity 6300 (6nm)"
+    },
+    {
+     "label": "Rear camera",
+     "value": "13MP main"
+    },
+    {
+     "label": "Battery",
+     "value": "6,000mAh"
+    },
+    {
+     "label": "Memory",
+     "value": "8GB RAM · 256GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "Other",
+     "value": "3.5mm headphone jack"
+    },
+    {
+     "label": "Dimensions & weight",
+     "value": "7.99 mm thick · 205 g"
+    },
+    {
+     "label": "OS",
+     "value": "Xiaomi HyperOS 2"
+    },
+    {
+     "label": "Version",
+     "value": "China-market model (not sold by Xiaomi UAE) — software may not include Google Play services"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Star Rock Black, Cloud Mist White, Lime Green, Twilight Purple"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.9-inch, up to 120Hz, 810 nits peak brightness",
+    "MediaTek Dimensity 6300 (6nm)",
+    "Rear camera: 13MP main",
+    "Battery: 6,000mAh",
+    "Memory: 8GB RAM · 256GB storage"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-31T06:44:09+04:00"
+  },
+  {
+   "slug": "redmi-note-15-pro",
+   "name": "Xiaomi Redmi Note 15 Pro 5G",
+   "brand": "Redmi",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/redmi-note-15-pro/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "Xiaomi Redmi Note 15 Pro 5G",
+   "image": "images/noorix/2026-12-31-redmi-note-15-pro.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2026-12-31-redmi-note-15-pro.png",
+   "image_sha256": "2f3cf0485cd44d934005c157ef6415ea1eb4928ad07c7723630cc034574ec3a4",
+   "image_bytes": 246469,
+   "product_photo": "assets/noorix-products/redmi-note-15-pro.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/redmi-note-15-pro.webp",
+   "prices": [
+    {
+     "variant": "12GB / 256GB",
+     "aed": 1401
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "12GB",
+     "storage": "256GB",
+     "price": 1401
+    }
+   ],
+   "colours": [
+    "Black",
+    "Titanium"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Redmi"
+    },
+    {
+     "label": "Model",
+     "value": "Redmi Note 15 Pro 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.83-inch AMOLED, 1.5K, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Dimensity 7400-Ultra"
+    },
+    {
+     "label": "Main camera",
+     "value": "200MP OIS (1/1.4\")"
+    },
+    {
+     "label": "Battery",
+     "value": "6,580mAh · 45W"
+    },
+    {
+     "label": "Durability",
+     "value": "IP66 / IP68 / IP69 / IP69K"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Titanium"
+    },
+    {
+     "label": "Configurations",
+     "value": "12GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.83-inch AMOLED, 1.5K, 120Hz",
+    "MediaTek Dimensity 7400-Ultra",
+    "Main camera: 200MP OIS (1/1.4\")",
+    "Battery: 6,580mAh · 45W",
+    "IP66 / IP68 / IP69 / IP69K"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2026-12-31T06:44:11+04:00"
+  }
+ ],
+ "ready": [
+  "apple-airpods-pro-3",
+  "redmi-15r",
+  "redmi-note-15-pro"
+ ]
+}
