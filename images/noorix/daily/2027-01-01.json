@@ -1,0 +1,292 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T06:46:31+04:00",
+ "rotation_slot": 5,
+ "candidates": [
+  {
+   "slug": "oppo-a6",
+   "name": "OPPO A6 5G",
+   "brand": "OPPO",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oppo-a6/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "OPPO A6 5G",
+   "image": "images/noorix/2027-01-01-oppo-a6.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2027-01-01-oppo-a6.png",
+   "image_sha256": "6d4376229f84fe1227218d412ff029f0e7cd37f42a50a6374a130b5931c2deb4",
+   "image_bytes": 264731,
+   "product_photo": "assets/noorix-products/oppo-a6.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oppo-a6.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1081
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1081
+    }
+   ],
+   "colours": [
+    "Sapphire Blue"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OPPO"
+    },
+    {
+     "label": "Model",
+     "value": "A6 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.75-inch LCD, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "MediaTek Dimensity 6300"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP + 2MP"
+    },
+    {
+     "label": "Battery",
+     "value": "7,000mAh · 45W"
+    },
+    {
+     "label": "Durability",
+     "value": "IP69"
+    },
+    {
+     "label": "Colours",
+     "value": "Sapphire Blue"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "Display: 6.75-inch LCD, 120Hz",
+    "Processor: MediaTek Dimensity 6300",
+    "Rear cameras: 50MP + 2MP",
+    "Battery: 7,000mAh · 45W",
+    "Durability: IP69"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2027-01-01T06:46:28+04:00"
+  },
+  {
+   "slug": "vivo-x300-ultra",
+   "name": "vivo X300 Ultra 5G",
+   "brand": "vivo",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/vivo-x300-ultra/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "vivo X300 Ultra 5G",
+   "image": "images/noorix/2027-01-01-vivo-x300-ultra.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2027-01-01-vivo-x300-ultra.png",
+   "image_sha256": "097948a84f4b5b1f3e1e4d120fd3598fea3e0c63b8185328b1c9fa28528cf83d",
+   "image_bytes": 325396,
+   "product_photo": "assets/noorix-products/vivo-x300-ultra.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/vivo-x300-ultra.webp",
+   "prices": [
+    {
+     "variant": "16GB / 512GB",
+     "aed": 5799
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "512GB",
+     "price": 5799
+    }
+   ],
+   "colours": [
+    "Black",
+    "Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "vivo"
+    },
+    {
+     "label": "Model",
+     "value": "X300 Ultra"
+    },
+    {
+     "label": "Display",
+     "value": "6.82-inch AMOLED, 3168 × 1440"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 8 Elite Gen 5"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "200MP + 50MP + 200MP + 5MP (ZEISS)"
+    },
+    {
+     "label": "Front camera",
+     "value": "50MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,600mAh · 100W wired · 40W wireless"
+    },
+    {
+     "label": "OS",
+     "value": "OriginOS 6 (Android 16)"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.82-inch AMOLED, 3168 × 1440",
+    "Snapdragon 8 Elite Gen 5",
+    "200MP + 50MP + 200MP + 5MP (ZEISS)",
+    "Front camera: 50MP",
+    "6,600mAh · 100W wired · 40W wireless"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2027-01-01T06:46:29+04:00"
+  },
+  {
+   "slug": "vivo-y31s",
+   "name": "vivo Y31s 5G",
+   "brand": "vivo",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/vivo-y31s/",
+   "kicker": "Now at NOORIX",
+   "status": "ready",
+   "title": "vivo Y31s 5G",
+   "image": "images/noorix/2027-01-01-vivo-y31s.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2027-01-01-vivo-y31s.png",
+   "image_sha256": "a43461ae8c575365c35ad15e04616296199677a2934cce836cb69859e6dedd93",
+   "image_bytes": 321985,
+   "product_photo": "assets/noorix-products/vivo-y31s.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/vivo-y31s.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1249
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1249
+    }
+   ],
+   "colours": [
+    "Black",
+    "White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "vivo"
+    },
+    {
+     "label": "Model",
+     "value": "Y31s 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.72-inch FHD+ LCD, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Snapdragon 4 Gen 2"
+    },
+    {
+     "label": "Rear camera",
+     "value": "50MP"
+    },
+    {
+     "label": "Front camera",
+     "value": "32MP"
+    },
+    {
+     "label": "Battery",
+     "value": "6,500mAh · 44W"
+    },
+    {
+     "label": "Durability",
+     "value": "IP68 & IP69"
+    },
+    {
+     "label": "Colours",
+     "value": "Black, White"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.72-inch FHD+ LCD, 120Hz",
+    "Processor: Snapdragon 4 Gen 2",
+    "Rear camera: 50MP",
+    "Front camera: 32MP",
+    "Battery: 6,500mAh · 44W"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2027-01-01T06:46:31+04:00"
+  }
+ ],
+ "ready": [
+  "oppo-a6",
+  "vivo-x300-ultra",
+  "vivo-y31s"
+ ]
+}
