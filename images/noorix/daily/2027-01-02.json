@@ -1,0 +1,414 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:40:37+04:00",
+ "rotation_slot": 6,
+ "candidates": [
+  {
+   "slug": "apple-iphone-17e-silicone-case-magsafe",
+   "name": "Apple iPhone 17e Silicone Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17e-silicone-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "not in stock (LimitedAvailability)"
+  },
+  {
+   "slug": "apple-iphone-17-pro-max",
+   "name": "Apple iPhone 17 Pro Max",
+   "brand": "Apple",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-max/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "text outside its area: 'spec' (733, 923, 1083, 951) not in (685, 390, 1140, 950)"
+  },
+  {
+   "slug": "oneplus-11",
+   "name": "OnePlus 11 5G",
+   "brand": "OnePlus",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/oneplus-11/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "OnePlus 11 5G",
+   "image": "images/noorix/2027-01-02-oneplus-11.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2027-01-02-oneplus-11.png",
+   "image_sha256": "750eeab7fa685dc7216a088bbae42876ac890dd8abf47781395e11a999f933b9",
+   "image_bytes": 417016,
+   "product_photo": "assets/noorix-products/oneplus-11.png",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/oneplus-11.png",
+   "prices": [
+    {
+     "variant": "16GB / 256GB",
+     "aed": 1150
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "16GB",
+     "storage": "256GB",
+     "price": 1150
+    }
+   ],
+   "colours": [
+    "Titan Black",
+    "Eternal Green"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "OnePlus"
+    },
+    {
+     "label": "Model",
+     "value": "OnePlus 11"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch QHD+ (1440 × 3216) LTPO3 AMOLED, 1–120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Qualcomm Snapdragon 8 Gen 2"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP main (Sony IMX890, OIS) · 48MP ultra-wide · 32MP 2x portrait telephoto, Hasselblad"
+    },
+    {
+     "label": "Front camera",
+     "value": "16MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 100W SUPERVOOC (80W on North American units)"
+    },
+    {
+     "label": "Memory",
+     "value": "16GB RAM · 256GB storage"
+    },
+    {
+     "label": "SIM",
+     "value": "Dual nano-SIM"
+    },
+    {
+     "label": "Network",
+     "value": "5G"
+    },
+    {
+     "label": "OS at launch",
+     "value": "OxygenOS 13 (Android 13)"
+    },
+    {
+     "label": "Condition",
+     "value": "Brand new with box"
+    },
+    {
+     "label": "Colours",
+     "value": "Titan Black, Eternal Green"
+    },
+    {
+     "label": "Configurations",
+     "value": "16GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch QHD+ (1440 × 3216) LTPO3 AMOLED, 1–120Hz",
+    "Qualcomm Snapdragon 8 Gen 2",
+    "50MP main (Sony IMX890, OIS) · 48MP ultra-wide · 32MP 2x portrait telephoto, Hasselblad",
+    "Front camera: 16MP",
+    "5,000mAh · 100W SUPERVOOC (80W on North American units)"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2027-01-02T06:40:28+04:00"
+  },
+  {
+   "slug": "samsung-galaxy-a57",
+   "name": "Samsung Galaxy A57 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-a57/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Samsung Galaxy A57 5G",
+   "image": "images/noorix/2027-01-02-samsung-galaxy-a57.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2027-01-02-samsung-galaxy-a57.png",
+   "image_sha256": "5fee02386b614a71d7cb24e0535a7c45272f326f2a4a8b46200beab94dabcd72",
+   "image_bytes": 302638,
+   "product_photo": "assets/noorix-products/samsung-galaxy-a57.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-a57.webp",
+   "prices": [
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1378
+    },
+    {
+     "variant": "12GB / 512GB",
+     "aed": 1999
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1378
+    },
+    {
+     "ram": "12GB",
+     "storage": "512GB",
+     "price": 1999
+    }
+   ],
+   "colours": [
+    "Awesome Navy",
+    "Awesome Gray",
+    "Awesome Icyblue",
+    "Awesome Lilac"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy A57 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch Super AMOLED+, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Exynos 1680 (4nm)"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP OIS · 12MP ultra-wide · 5MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "12MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 45W wired"
+    },
+    {
+     "label": "Weight",
+     "value": "179 g"
+    },
+    {
+     "label": "Colours",
+     "value": "Awesome Navy, Awesome Gray, Awesome Icyblue, Awesome Lilac"
+    },
+    {
+     "label": "Configurations",
+     "value": "8GB RAM / 256GB · 12GB RAM / 512GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch Super AMOLED+, 120Hz",
+    "Processor: Exynos 1680 (4nm)",
+    "50MP OIS · 12MP ultra-wide · 5MP macro",
+    "Front camera: 12MP",
+    "Battery: 5,000mAh · 45W wired"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2027-01-02T06:40:30+04:00"
+  },
+  {
+   "slug": "google-pixel-11-pro-xl",
+   "name": "Google Pixel 11 Pro XL 5G",
+   "brand": "Google",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/google-pixel-11-pro-xl/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "text outside its area: 'spec' (733, 925, 1127, 952) not in (685, 390, 1140, 950)"
+  },
+  {
+   "slug": "samsung-galaxy-z-fold8-ultra-clear-magnet-case",
+   "name": "Samsung Galaxy Z Fold8 Ultra Clear Magnet Case",
+   "brand": "Samsung",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/samsung-galaxy-z-fold8-ultra-clear-magnet-case/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-macbook-neo",
+   "name": "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-neo/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "apple-iphone-17-pro-silicone-case-magsafe",
+   "name": "Apple iPhone 17 Pro Silicone Case with MagSafe",
+   "brand": "Apple",
+   "category": "Cases",
+   "url": "https://noorixae.com/product/apple-iphone-17-pro-silicone-case-magsafe/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "fewer than 4 specs on page"
+  },
+  {
+   "slug": "apple-macbook-pro-14-m5",
+   "name": "Apple MacBook Pro 14-inch M5 (2025)",
+   "brand": "Apple",
+   "category": "Laptops",
+   "url": "https://noorixae.com/product/apple-macbook-pro-14-m5/",
+   "kicker": "Flagship pick",
+   "status": "skipped",
+   "reason": "not in stock (BackOrder)"
+  },
+  {
+   "slug": "samsung-galaxy-a37",
+   "name": "Samsung Galaxy A37 5G",
+   "brand": "Samsung",
+   "category": "Smartphones",
+   "url": "https://noorixae.com/product/samsung-galaxy-a37/",
+   "kicker": "Flagship pick",
+   "status": "ready",
+   "title": "Samsung Galaxy A37 5G",
+   "image": "images/noorix/2027-01-02-samsung-galaxy-a37.png",
+   "image_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/images/noorix/2027-01-02-samsung-galaxy-a37.png",
+   "image_sha256": "88652ad2f86e576f74aee3e903971ba9040e013bd540b196f5b96136df8aebc4",
+   "image_bytes": 302759,
+   "product_photo": "assets/noorix-products/samsung-galaxy-a37.webp",
+   "product_photo_raw_url": "https://raw.githubusercontent.com/ikramulhaq5511-jpg/linkedin-post-images/main/assets/noorix-products/samsung-galaxy-a37.webp",
+   "prices": [
+    {
+     "variant": "6GB / 128GB",
+     "aed": 1034
+    },
+    {
+     "variant": "8GB / 128GB",
+     "aed": 1099
+    },
+    {
+     "variant": "8GB / 256GB",
+     "aed": 1229
+    }
+   ],
+   "all_variants": [
+    {
+     "ram": "6GB",
+     "storage": "128GB",
+     "price": 1034
+    },
+    {
+     "ram": "8GB",
+     "storage": "128GB",
+     "price": 1099
+    },
+    {
+     "ram": "8GB",
+     "storage": "256GB",
+     "price": 1229
+    }
+   ],
+   "colours": [
+    "Awesome Charcoal",
+    "Awesome Lavender",
+    "Awesome Graygreen",
+    "Awesome White"
+   ],
+   "specs": [
+    {
+     "label": "Brand",
+     "value": "Samsung"
+    },
+    {
+     "label": "Model",
+     "value": "Galaxy A37 5G"
+    },
+    {
+     "label": "Display",
+     "value": "6.7-inch Super AMOLED, 120Hz"
+    },
+    {
+     "label": "Processor",
+     "value": "Exynos 1480"
+    },
+    {
+     "label": "Rear cameras",
+     "value": "50MP OIS · 8MP ultra-wide · 5MP macro"
+    },
+    {
+     "label": "Front camera",
+     "value": "12MP"
+    },
+    {
+     "label": "Battery",
+     "value": "5,000mAh · 45W wired"
+    },
+    {
+     "label": "Weight",
+     "value": "196 g"
+    },
+    {
+     "label": "Colours",
+     "value": "Awesome Charcoal, Awesome Lavender, Awesome Graygreen, Awesome White"
+    },
+    {
+     "label": "Configurations",
+     "value": "6GB RAM / 128GB · 8GB RAM / 128GB · 8GB RAM / 256GB"
+    }
+   ],
+   "card_specs": [
+    "6.7-inch Super AMOLED, 120Hz",
+    "Processor: Exynos 1480",
+    "50MP OIS · 8MP ultra-wide · 5MP macro",
+    "Front camera: 12MP",
+    "Battery: 5,000mAh · 45W wired"
+   ],
+   "subtitle": "",
+   "payment": {
+    "cod": true,
+    "card": true,
+    "tabby": true,
+    "tamara_not_offered": true,
+    "free_delivery": true,
+    "returns_7_day": true,
+    "payment_text": "Pay by card or Cash on Delivery. Tabby instalments are available on eligible orders, subject to Tabby approval. Tamara is not offered at checkout."
+   },
+   "availability": "InStock",
+   "validation": "passed: text complete, no overflow/overlap, photo size ok",
+   "checked_at": "2027-01-02T06:40:37+04:00"
+  }
+ ],
+ "ready": [
+  "oneplus-11",
+  "samsung-galaxy-a57",
+  "samsung-galaxy-a37"
+ ]
+}
